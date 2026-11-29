@@ -1,0 +1,115 @@
+{
+  "routes": [
+    {
+      "id": "rikpms7",
+      "name": "",
+      "gpx": "rikpms7.gpx",
+      "stats": {
+        "distanceKm": 4.68,
+        "ascentM": 292,
+        "descentM": 11,
+        "maxEleM": 618,
+        "start": {
+          "lat": 57.166731,
+          "lon": -2.793945
+        }
+      },
+      "parking": {
+        "label": "Start of GPX route",
+        "lat": 57.166731,
+        "lon": -2.793945
+      },
+      "summits": [
+        "GM/ES-047"
+      ],
+      "hills": [],
+      "terrain": "easy",
+      "drawn": {
+        "points": [
+          {
+            "lat": 57.166756,
+            "lon": -2.79395
+          },
+          {
+            "lat": 57.16646,
+            "lon": -2.824624
+          },
+          {
+            "lat": 57.16881,
+            "lon": -2.844107
+          }
+        ],
+        "modes": [
+          "path",
+          "path"
+        ]
+      }
+    }
+  ],
+  "name": "LC December Cakes and Summit",
+  "tags": [
+    "Friday"
+  ],
+  "notes": "",
+  "links": [],
+  "photos": [
+    {
+      "file": "mx2bf6xk-2l0q-pasted.jpg",
+      "caption": "Best parking option"
+    }
+  ],
+  "timetable": {
+    "start": "09:00",
+    "stages": [
+      {
+        "id": "sbsbnx",
+        "type": "drive",
+        "label": "Drive to LC",
+        "minutes": 55,
+        "route": "rikpms7"
+      },
+      {
+        "id": "g1t7wz",
+        "type": "break",
+        "label": "Cakes",
+        "minutes": 80
+      },
+      {
+        "id": "8x6dk2",
+        "type": "drive",
+        "label": "",
+        "minutes": 15
+      },
+      {
+        "id": "2r399l",
+        "type": "walk",
+        "label": "Walk in",
+        "minutes": 75,
+        "route": "rikpms7"
+      },
+      {
+        "id": "d0cir3",
+        "type": "activate",
+        "label": "",
+        "minutes": 40,
+        "summit": "GM/ES-047"
+      },
+      {
+        "id": "w52k7n",
+        "type": "walk",
+        "label": "Walk back",
+        "minutes": 70,
+        "route": "rikpms7"
+      },
+      {
+        "id": "ulevk3",
+        "type": "drive",
+        "label": "Drive home",
+        "minutes": 45
+      }
+    ]
+  },
+  "id": "lc-december-cakes-and-summit",
+  "updated": "2026-11-29T20:53:21.230Z",
+  "created": "2026-11-29T20:53:21.230Z"
+}
