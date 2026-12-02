@@ -1,5 +1,5 @@
 <script>
-  import { onMount } from 'svelte';
+  import { onMount, tick } from 'svelte';
   import L from 'leaflet';
   import { createMap, summitMarker, hillMarker, parkingMarker, trackLayer, routeTrack, esc, summitLinks, hillLinks, whPopupLinks, COLORS, POINTS_COLORS, sizeSummitsOnZoom, webZoom, mapZoom } from '../lib/map.js';
   import { getSummits, getHills, getIndex, getTrip, saveTrip, getActivations } from '../lib/store.js';
@@ -9,6 +9,16 @@
   let { edit = false } = $props();
 
   const VIEW_KEY = 'sota-trip-home-view';
+  const LIST_KEY = 'sota-trip-home-list'; // "hidden" when the trip list is collapsed
+
+  // Collapse the trip list to give the map the whole width. Remembered in this browser.
+  let listHidden = $state((() => { try { return localStorage.getItem(LIST_KEY) === 'hidden'; } catch { return false; } })());
+  async function toggleList() {
+    listHidden = !listHidden;
+    try { localStorage.setItem(LIST_KEY, listHidden ? 'hidden' : 'shown'); } catch {}
+    await tick();
+    map?.invalidateSize(); // the map's box changed size
+  }
   let mapEl;
   let map;
   let trips = $state([]);
@@ -268,8 +278,8 @@
   </li>
 {/snippet}
 
-<div class="home">
-  <aside>
+<div class="home" class:list-hidden={listHidden}>
+  <aside hidden={listHidden}>
     <input type="search" placeholder="Search trips, summits, tags…" bind:value={query} />
     {#if summitFilter}
       <div class="chip summit filter">
@@ -310,7 +320,13 @@
       Summits: SOTA ({summitsData?.updated ?? '…'}). Hills: Database of British and Irish Hills (CC BY 4.0).
     </p>
   </aside>
-  <div class="map" bind:this={mapEl}></div>
+  <div class="map-wrap">
+    <div class="map" bind:this={mapEl}></div>
+    <button class="list-toggle" onclick={toggleList} aria-expanded={!listHidden} aria-label={listHidden ? 'Show trip list' : 'Hide trip list'}
+            title={listHidden ? 'Show the trip list' : 'Hide the trip list to use the whole width for the map'}>
+      <span class="arrow" aria-hidden="true"></span><span class="label" aria-hidden="true">{listHidden ? 'Trips' : 'Hide trips'}</span>
+    </button>
+  </div>
 </div>
 
 <style>
@@ -322,7 +338,20 @@
     border-right: 1px solid var(--line);
     background: var(--panel);
   }
+  aside[hidden] { display: none; }
+  .map-wrap { flex: 1; min-width: 0; min-height: 0; position: relative; display: flex; }
   .map { flex: 1; min-width: 0; }
+  /* A tab on the map's edge next to the list: ‹ hides it, › Trips brings it back. */
+  .list-toggle {
+    position: absolute; z-index: 1000; left: 0; top: 50%; transform: translateY(-50%);
+    display: flex; align-items: center; gap: 0.3rem;
+    padding: 0.7rem 0.35rem; border-radius: 0 6px 6px 0; border-left: 0;
+    background: var(--panel); box-shadow: 1px 1px 4px rgba(0, 0, 0, 0.25); font-size: 0.85rem;
+  }
+  .list-toggle .arrow::before { content: '‹'; font-size: 1.2rem; line-height: 1; }
+  .list-hidden .list-toggle .arrow::before { content: '›'; }
+  .list-hidden .list-toggle { padding-right: 0.55rem; }
+  .home:not(.list-hidden) .list-toggle .label { display: none; } /* just ‹ beside the list */
   input[type=search] { width: 100%; }
   .filter { align-self: flex-start; }
   .count { margin: 0; }
@@ -362,5 +391,14 @@
   @media (max-width: 800px) {
     .home { flex-direction: column-reverse; }
     aside { width: auto; max-height: 45%; border-right: 0; border-top: 1px solid var(--line); }
+    /* The list sits under the map here, so the tab goes on the bottom edge. */
+    .list-toggle {
+      left: 50%; top: auto; bottom: 2.8rem; transform: translateX(-50%); /* above the attribution line */
+      padding: 0.3rem 0.9rem; border-radius: 999px; border-left: 1px solid var(--line);
+    }
+    .list-toggle .arrow::before { content: '▾'; font-size: 1rem; }
+    .list-hidden .list-toggle .arrow::before { content: '▴'; }
+    .list-hidden .list-toggle { padding-right: 0.9rem; }
+    .home:not(.list-hidden) .list-toggle .label { display: inline; }
   }
 </style>
