@@ -83,7 +83,7 @@
         "id": "utl5m6",
         "type": "drive",
         "label": "",
-        "minutes": 60,
+        "minutes": 80,
         "route": "rgx2fle"
       },
       {
@@ -111,11 +111,11 @@
         "id": "b0xyal",
         "type": "drive",
         "label": "Drive home",
-        "minutes": 60
+        "minutes": 80
       }
     ]
   },
   "id": "lochnagar-with-tim",
-  "updated": "2026-12-02T14:59:13.143Z",
+  "updated": "2026-12-02T20:35:51.474Z",
   "created": "2026-12-02T14:59:13.143Z"
 }
