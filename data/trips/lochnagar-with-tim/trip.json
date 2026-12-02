@@ -1,0 +1,121 @@
+{
+  "routes": [
+    {
+      "id": "rgx2fle",
+      "name": "",
+      "gpx": "rgx2fle.gpx",
+      "stats": {
+        "distanceKm": 20.06,
+        "ascentM": 854,
+        "descentM": 857,
+        "maxEleM": 1146,
+        "start": {
+          "lat": 56.952668,
+          "lon": -3.137938
+        }
+      },
+      "parking": {
+        "label": "Start of GPX route",
+        "lat": 56.952668,
+        "lon": -3.137938
+      },
+      "summits": [
+        "GM/ES-008"
+      ],
+      "hills": [],
+      "company": "fraser",
+      "drawn": {
+        "points": [
+          {
+            "lat": 56.95267,
+            "lon": -3.137944
+          },
+          {
+            "lat": 56.958929,
+            "lon": -3.19478
+          },
+          {
+            "lat": 56.956214,
+            "lon": -3.221753
+          },
+          {
+            "lat": 56.960286,
+            "lon": -3.245548
+          },
+          {
+            "lat": 56.942826,
+            "lon": -3.218616
+          },
+          {
+            "lat": 56.929949,
+            "lon": -3.18636
+          },
+          {
+            "lat": 56.949193,
+            "lon": -3.158322
+          },
+          {
+            "lat": 56.952776,
+            "lon": -3.137936
+          }
+        ],
+        "modes": [
+          "path",
+          "path",
+          "path",
+          "path",
+          "path",
+          "path",
+          "path"
+        ]
+      }
+    }
+  ],
+  "name": "Lochnagar with Tim",
+  "tags": [],
+  "notes": "",
+  "links": [],
+  "photos": [],
+  "timetable": {
+    "start": "09:00",
+    "stages": [
+      {
+        "id": "utl5m6",
+        "type": "drive",
+        "label": "",
+        "minutes": 60,
+        "route": "rgx2fle"
+      },
+      {
+        "id": "ky4i9t",
+        "type": "walk",
+        "label": "Walk in",
+        "minutes": 150,
+        "route": "rgx2fle"
+      },
+      {
+        "id": "7kl03h",
+        "type": "activate",
+        "label": "",
+        "minutes": 40,
+        "summit": "GM/ES-008"
+      },
+      {
+        "id": "fao6wx",
+        "type": "walk",
+        "label": "Walk out",
+        "minutes": 155,
+        "route": "rgx2fle"
+      },
+      {
+        "id": "b0xyal",
+        "type": "drive",
+        "label": "Drive home",
+        "minutes": 60
+      }
+    ]
+  },
+  "id": "lochnagar-with-tim",
+  "updated": "2026-12-02T14:59:13.143Z",
+  "created": "2026-12-02T14:59:13.143Z"
+}
