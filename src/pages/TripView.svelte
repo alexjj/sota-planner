@@ -4,7 +4,8 @@
   import { createMap, summitMarker, hillMarker, parkingMarker, trackLayer, routeTrack, esc, summitLinks, whPopupLinks, sizeSummitsOnZoom, mapZoom } from '../lib/map.js';
   import { getSummits, getHills, getTrip, getGpxText, gpxUrl, photoUrl, googleMapsUrl, getPace, getZones, saveZones, getLidarZones } from '../lib/store.js';
   import { activationZone, ZONE_SOURCE } from '../lib/elevation.js';
-  import { zoneCurrent, ZONE_DROP } from '../lib/zones.js';
+  import { zoneCurrent, zoneFromGpx, ZONE_DROP } from '../lib/zones.js';
+  import { showFlash } from '../lib/flash.svelte.js';
   import { paceFor, ridePaceFor, statsMinutes, round5, TERRAINS, COMPANY } from '../lib/pace.js';
   import { parseGpx } from '../lib/gpx.js';
   import { routeWalkMinutes, routeTimes, oneWayKm } from '../lib/plan.js';
@@ -83,47 +84,112 @@
   let zoneWorking = $state.raw(new Set()); // refs being worked out
   let zoneFailed = $state.raw(new Set());
   let zoneLayer;
+  const zonePolys = new Map(); // ref -> its outline on the map
+  let zoneColors = new Map(); // ref -> its route's colour
+  let lidarZones = {};
+  let zoneBusy = $state.raw(new Set()); // refs being uploaded or removed
 
   /** Where a zone came from, for tooltips. */
-  const zoneSource = (zone) => (zone.source
-    ? `surveyed: ${zone.source} terrain${zone.by ? ` by ${zone.by}` : ''}${zone.credit ? `, © ${zone.credit}` : ''}, ${zone.licence}`
-    : `estimated from ${ZONE_SOURCE}, about 10 m detail`);
+  const zoneSource = (zone) => (zone.manual
+    ? `your uploaded GPX${zone.name ? ` "${zone.name}"` : ''}${zone.added ? `, added ${zone.added}` : ''}`
+    : zone.source
+      ? `surveyed: ${zone.source} terrain${zone.by ? ` by ${zone.by}` : ''}${zone.credit ? `, © ${zone.credit}` : ''}, ${zone.licence}`
+      : `estimated from ${ZONE_SOURCE}, about 10 m detail`);
+  const zoneKind = (zone) => (zone.manual ? 'Your uploaded GPX' : zone.source ? `Surveyed (${zone.source} LiDAR)` : 'Estimated from terrain tiles');
 
-  function drawZone(ref, zone, color) {
+  function drawZone(ref, zone) {
+    zonePolys.get(ref)?.remove();
+    zonePolys.delete(ref);
+    if (!zone) return;
     const alt = summit(ref).alt;
-    L.polygon([zone.ring, ...(zone.holes ?? [])], { pane: 'zones', color, weight: 2, dashArray: zone.source ? null : '5 4', fillOpacity: 0.12 })
-      .bindTooltip(`${ref} activation zone${alt != null ? `: above ${alt - ZONE_DROP} m` : ''}${zone.truncated ? ' (larger than shown)' : ''}<br><span class="muted">${zone.source ? `Surveyed (${zone.source} LiDAR)` : 'Estimated from terrain tiles'}</span>`, { sticky: true })
+    // Uploaded and surveyed outlines solid, estimated ones dashed.
+    const poly = L.polygon([zone.ring, ...(zone.holes ?? [])], {
+      pane: 'zones', color: zoneColors.get(ref), weight: zone.manual ? 2.5 : 2,
+      dashArray: zone.manual || zone.source ? null : '5 4', fillOpacity: 0.12,
+    })
+      .bindTooltip(`${ref} activation zone${alt != null ? `: above ${alt - ZONE_DROP} m` : ''}${zone.truncated ? ' (larger than shown)' : ''}<br><span class="muted">${esc(zoneKind(zone))}</span>`, { sticky: true })
       .addTo(zoneLayer);
+    zonePolys.set(ref, poly);
+  }
+
+  function setZone(ref, zone) {
+    zones = { ...zones, [ref]: zone };
+    drawZone(ref, zone);
+  }
+
+  /** Work out a summit's zone from terrain heights; returns it, or null if that fails. */
+  async function workOutZone(ref) {
+    const s = summit(ref);
+    if (s.lat == null) return null;
+    zoneWorking = new Set([...zoneWorking, ref]);
+    try {
+      const z = await activationZone(s);
+      setZone(ref, z);
+      return z;
+    } catch (e) {
+      console.warn(`Activation zone for ${ref}:`, e);
+      zoneFailed = new Set([...zoneFailed, ref]);
+      return null;
+    } finally {
+      zoneWorking = new Set([...zoneWorking].filter((r) => r !== ref));
+    }
   }
 
   async function loadZones(colors) {
-    // Surveyed (LiDAR) zones first, then ones worked out earlier, then work out the rest.
+    // Your uploaded zones first, then surveyed (LiDAR) ones, then ones worked out
+    // earlier, then work out the rest.
+    zoneColors = colors;
     const [lidar, saved] = await Promise.all([getLidarZones(), getZones().catch(() => ({}))]);
-    const known = { ...saved, ...lidar };
-    zones = known;
-    if ([...colors.keys()].some((ref) => lidar[ref])) {
+    lidarZones = lidar;
+    if ([...colors.keys()].some((ref) => lidar[ref] && !saved[ref]?.manual)) {
       map.attributionControl.addAttribution('Surveyed zones: AD8IS, Scottish Remote Sensing Portal LiDAR (OGL v3)');
     }
     const added = {};
-    for (const [ref, color] of colors) {
-      if (lidar[ref]) { drawZone(ref, lidar[ref], color); continue; }
-      if (zoneCurrent(saved[ref])) { drawZone(ref, saved[ref], color); continue; }
-      const s = summit(ref);
-      if (s.lat == null) continue;
-      zoneWorking = new Set([...zoneWorking, ref]);
-      try {
-        const z = await activationZone(s);
-        added[ref] = z;
-        zones = { ...zones, [ref]: z };
-        drawZone(ref, z, color);
-      } catch (e) {
-        console.warn(`Activation zone for ${ref}:`, e);
-        zoneFailed = new Set([...zoneFailed, ref]);
-      }
-      zoneWorking = new Set([...zoneWorking].filter((r) => r !== ref));
+    for (const ref of colors.keys()) {
+      const known = saved[ref]?.manual ? saved[ref] : lidar[ref] ?? (zoneCurrent(saved[ref]) ? saved[ref] : null);
+      if (known) { setZone(ref, known); continue; }
+      const z = await workOutZone(ref);
+      if (z) added[ref] = z;
     }
     if (edit && Object.keys(added).length) {
       saveZones(added).catch((e) => console.warn("Couldn't save activation zones:", e));
+    }
+  }
+
+  async function uploadZone(ref, input) {
+    const file = input.files?.[0];
+    input.value = ''; // so choosing the same file again still fires
+    if (!file) return;
+    zoneBusy = new Set([...zoneBusy, ref]);
+    try {
+      const zone = zoneFromGpx(await file.text(), summit(ref));
+      if (!zone.name) zone.name = file.name.replace(/\.gpx$/i, '').slice(0, 80);
+      await saveZones({ [ref]: zone });
+      setZone(ref, zone);
+      zoneFailed = new Set([...zoneFailed].filter((r) => r !== ref));
+      showFlash(`Saved your activation zone for ${ref}: it's shown instead of the surveyed or estimated one.`);
+    } catch (e) {
+      showFlash(`Couldn't use that GPX for ${ref}: ${e.message}`);
+    } finally {
+      zoneBusy = new Set([...zoneBusy].filter((r) => r !== ref));
+    }
+  }
+
+  async function removeZone(ref) {
+    if (!confirm(`Remove your uploaded activation zone for ${ref}? The surveyed or estimated one will show instead.`)) return;
+    zoneBusy = new Set([...zoneBusy, ref]);
+    try {
+      await saveZones({ [ref]: null });
+      setZone(ref, lidarZones[ref] ?? null);
+      if (!lidarZones[ref]) {
+        const z = await workOutZone(ref);
+        if (z) await saveZones({ [ref]: z });
+      }
+      showFlash(`Removed your activation zone for ${ref}.`);
+    } catch (e) {
+      showFlash(`Couldn't remove it: ${e.message}`);
+    } finally {
+      zoneBusy = new Set([...zoneBusy].filter((r) => r !== ref));
     }
   }
 
@@ -264,7 +330,7 @@
                   {s.name}
                   <span class="muted small">{s.alt ?? '?'} m · {s.points ?? '?'} pts</span>
                   {#if zones[ref]}
-                    <span class="muted small" title="Activation zone: within {ZONE_DROP} m of the top ({s.alt} m) and joined to it. The outline on the map is {zoneSource(zones[ref])}.{zones[ref].truncated ? ' It reaches further than worked out.' : ''}">· AZ above {s.alt - ZONE_DROP} m{zones[ref].source ? ' (surveyed)' : ''}</span>
+                    <span class="muted small" title="Activation zone: within {ZONE_DROP} m of the top ({s.alt} m) and joined to it. The outline on the map is {zoneSource(zones[ref])}.{zones[ref].truncated ? ' It reaches further than worked out.' : ''}">· AZ above {s.alt - ZONE_DROP} m{zones[ref].manual ? ' (your GPX)' : zones[ref].source ? ' (surveyed)' : ''}</span>
                   {:else if zoneWorking.has(ref)}
                     <span class="muted small">· working out AZ…</span>
                   {:else if zoneFailed.has(ref)}
@@ -272,6 +338,19 @@
                   {/if}
                   <a class="small" href={summitLinks(s.ref).sotlas} target="_blank" rel="noopener">SOTLAS</a>
                   <a class="small" href={wl.walkhighlands} target="_blank" rel="noopener" title={wl.whTitle}>{wl.whLabel}</a>
+                  {#if edit && s.lat != null}
+                    {#if zoneBusy.has(ref)}
+                      <span class="muted small">saving…</span>
+                    {:else}
+                      <label class="file-link small" title="Upload a GPX outline of the activation zone (a track or route around it). It's shown instead of the surveyed or estimated zone.">
+                        {zones[ref]?.manual ? 'Replace AZ GPX' : 'Upload AZ GPX'}
+                        <input type="file" accept=".gpx,application/gpx+xml" onchange={(e) => uploadZone(ref, e.currentTarget)} />
+                      </label>
+                      {#if zones[ref]?.manual}
+                        <button class="link small" onclick={() => removeZone(ref)}>Remove</button>
+                      {/if}
+                    {/if}
+                  {/if}
                 </li>
               {/each}
               {#each r.hills as hid}
@@ -378,6 +457,9 @@
   .stats strong { font-size: 1.15rem; }
   .park-label { margin: 0 0 0.3rem; }
   .notes { white-space: pre-wrap; margin: 0; }
+  .file-link { color: var(--accent); cursor: pointer; text-decoration: underline; white-space: nowrap; }
+  .file-link input { display: none; }
+  button.link { background: none; border: 0; padding: 0; color: var(--accent); text-decoration: underline; cursor: pointer; }
   .spacer { flex: 1; }
   @media (max-width: 900px) {
     .layout { grid-template-columns: 1fr; }

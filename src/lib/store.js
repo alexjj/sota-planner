@@ -171,14 +171,20 @@ export async function getZones() {
   return loadJson('data/zones.json').catch(() => ({}));
 }
 
-/** Add newly worked-out zones to data/zones.json, keeping the ones already there. */
+/**
+ * Add zones to data/zones.json (worked out, or uploaded with `manual`), keeping
+ * the ones already there. A null value removes that summit's zone.
+ */
 export async function saveZones(added) {
   await getStatus();
   if (mode === 'github') {
     const text = await github.readFile(gh, 'data/zones.json');
     const all = mergeZones(text ? JSON.parse(text) : {}, added);
     const refs = Object.keys(added).join(', ');
-    await github.saveFile(gh, 'data/zones.json', JSON.stringify(all) + '\n', `Add activation zone: ${refs}`);
+    const values = Object.values(added);
+    const what = values.some((z) => z == null) ? 'Remove uploaded activation zone'
+      : values.some((z) => z.manual) ? 'Upload activation zone' : 'Add activation zone';
+    await github.saveFile(gh, 'data/zones.json', JSON.stringify(all) + '\n', `${what}: ${refs}`);
     return all;
   }
   if (mode === 'local') return api('PUT', 'api/zones', added);

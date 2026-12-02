@@ -2,7 +2,10 @@
 // its top, reachable without dropping below that height. Worked out once from
 // a height grid (see elevation.js activationZone) and saved in data/zones.json:
 //   { "GM/SS-011": { v, top, threshold, ring: [[lat, lon], ...], truncated? } }
+// A zone you've uploaded from a GPX (`manual: true`, with the GPX's `name` and the
+// date `added`) is stored there too and wins over the surveyed and worked-out ones.
 // Shared by the browser and the edit server, so no browser- or Node-only APIs here.
+import { parseGpx, gpxName, distanceM } from './gpx.js';
 
 /** Bump when the method changes, so older saved zones are worked out again. */
 export const ZONE_VERSION = 1;
@@ -152,8 +155,40 @@ function simplifyLine(pts, tol) {
   return [...simplifyLine(pts.slice(0, idx + 1), tol).slice(0, -1), ...simplifyLine(pts.slice(idx), tol)];
 }
 
-/** A saved zone that's still good (worked out with the current method). */
-export const zoneCurrent = (zone) => zone?.v === ZONE_VERSION && Array.isArray(zone.ring) && zone.ring.length >= 3;
+/** A saved zone that's still good (uploaded, or worked out with the current method). */
+export const zoneCurrent = (zone) => Array.isArray(zone?.ring) && zone.ring.length >= 3 && (zone.manual || zone.v === ZONE_VERSION);
+
+/**
+ * A zone from an uploaded GPX: its longest track or route, taken as a closed
+ * outline. Throws with a readable message if there isn't one, or if it's
+ * nowhere near the summit (probably the wrong file).
+ * @param summit { lat, lon } to check against, or null
+ */
+export function zoneFromGpx(text, summit) {
+  const lines = parseGpx(text);
+  const line = lines.sort((a, b) => b.length - a.length)[0];
+  if (!line || line.length < 3) throw new Error('No track or route with at least 3 points in that GPX');
+  let pts = line.map((p) => [p.lat, p.lon]);
+  const [a, b] = [pts[0], pts[pts.length - 1]];
+  if (a[0] === b[0] && a[1] === b[1]) pts = pts.slice(0, -1); // closed loop: drop the repeat
+  if (summit?.lat != null) {
+    const near = pts.some(([lat, lon]) => distanceM({ lat, lon }, summit) < 1500);
+    if (!near) throw new Error('That outline is more than 1.5 km from the summit; is it the right file?');
+  }
+  if (pts.length > 2000) {
+    // Simplify to about 1 m in local metres.
+    const [lat0, lon0] = pts[0];
+    const kx = 111320 * Math.cos(lat0 * Math.PI / 180), ky = 110574;
+    pts = simplifyRing(pts.map(([lat, lon]) => [(lon - lon0) * kx, (lat - lat0) * ky]), 1)
+      .map(([x, y]) => [lat0 + y / ky, lon0 + x / kx]);
+  }
+  return {
+    manual: true,
+    name: gpxName(text).slice(0, 80),
+    added: new Date().toISOString().slice(0, 10),
+    ring: pts.map(([lat, lon]) => [Math.round(lat * 1e6) / 1e6, Math.round(lon * 1e6) / 1e6]),
+  };
+}
 
 /** Keep only well-formed zones, for saving data/zones.json. */
 export function cleanZones(body) {
@@ -162,12 +197,19 @@ export function cleanZones(body) {
   const num = (v) => (Number.isFinite(Number(v)) ? Math.round(Number(v) * 10) / 10 : null);
   for (const [k, zone] of Object.entries(body ?? {}).slice(0, 5000)) {
     if (!ref.test(k) || !Array.isArray(zone?.ring)) continue;
+    // Uploaded outlines keep 6 decimals (~0.1 m); worked-out ones 5 (~1 m) is plenty.
+    const scale = zone.manual ? 1e6 : 1e5;
     const ring = zone.ring.slice(0, 5000)
       .map((p) => [Number(p?.[0]), Number(p?.[1])])
-      .filter(([lat, lon]) => Math.abs(lat) <= 90 && Math.abs(lon) <= 180)
-      .map(([lat, lon]) => [Math.round(lat * 1e5) / 1e5, Math.round(lon * 1e5) / 1e5]);
+      .filter(([lat, lon]) => Number.isFinite(lat) && Number.isFinite(lon) && Math.abs(lat) <= 90 && Math.abs(lon) <= 180)
+      .map(([lat, lon]) => [Math.round(lat * scale) / scale, Math.round(lon * scale) / scale]);
     if (ring.length < 3) continue;
-    out[k] = {
+    out[k] = zone.manual ? {
+      manual: true,
+      name: String(zone.name ?? '').slice(0, 80),
+      added: /^\d{4}-\d\d-\d\d$/.test(zone.added ?? '') ? zone.added : '',
+      ring,
+    } : {
       v: Number.isInteger(zone.v) ? zone.v : 0,
       top: num(zone.top),
       threshold: num(zone.threshold),
@@ -178,5 +220,5 @@ export function cleanZones(body) {
   return Object.fromEntries(Object.entries(out).sort(([a], [b]) => a.localeCompare(b)));
 }
 
-/** Saved zones with new ones added (new ones win). */
+/** Saved zones with new ones added (new ones win; a null removes that summit's zone). */
 export const mergeZones = (saved, added) => cleanZones({ ...(saved ?? {}), ...added });

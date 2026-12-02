@@ -53,6 +53,8 @@ delete. Change save behaviour there, not in one backend only.
   Bump `ZONE_VERSION` when the method changes so saved zones are redone.
   Surveyed LiDAR zones (`data/zones-lidar.json`, from `sources/az/gm.geojson.gz` via `npm run import-zones`; may have
   `holes`, plus source/licence fields) win over both and are never recomputed. Never hand-edit that file.
+  Uploaded zones (`{ manual: true, name, added, ring }` in `data/zones.json`, from `zoneFromGpx`) win over everything.
+  `saveZones({ [ref]: null })` removes one (mergeZones drops nulls).
 - **Walkhighlands links** (`data/walkhighlands.json`, `npm run import-walkhighlands`): `{ walks: { [id]: [name, path, km, grade] },
   summits: { [ref]: [id...] }, hills: { [hillId]: [id...] } }`, closest walk first. Built from a browser-saved copy of
   walkhighlands.co.uk/full.geojson in `sources/walkhighlands/` (gitignored: their tracks are copyright; never commit or

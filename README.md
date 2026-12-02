@@ -168,6 +168,14 @@ Fugro; © SEPA; © HES (each zone records which). Most is under the Open Governm
 five zones (GM/SI-118, SI-122, SI-204, SI-212, SI-214) come from data licensed for **non-commercial
 use only** (Non-Commercial Government Licence).
 
+**Your own zone:** when the surveyed or estimated outline is wrong (odd summit features, a
+misplaced top), click **Upload AZ GPX** next to the summit on the trip page (when you can edit) and
+choose a GPX with a track or route drawn around the zone. Its longest line is taken as the
+outline. That outline wins over everything else for that summit: it's drawn solid, marked "(your
+GPX)", and saved in `data/zones.json`. A file with no line, or one more than 1.5 km from the summit,
+is turned away. **Replace AZ GPX** swaps it, and **Remove** goes back to the surveyed or estimated
+zone.
+
 **Other summits** get an estimated zone, drawn dashed. The outline is worked out in the browser from [Mapterhorn](https://mapterhorn.com) terrain tiles
 (Copernicus GLO-30 and others, about 10 m pixels; free, no key). The tops are taken as the highest
 ground within 100 m of the summit. The zone is then everything joined to that top, edge to edge, that
