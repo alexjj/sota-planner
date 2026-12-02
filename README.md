@@ -179,12 +179,14 @@ zone.
 **Other summits** get an estimated zone, drawn dashed. The outline is worked out in the browser from [Mapterhorn](https://mapterhorn.com) terrain tiles
 (Copernicus GLO-30 and others, about 10 m pixels; free, no key). The tops are taken as the highest
 ground within 100 m of the summit. The zone is then everything joined to that top, edge to edge, that
-is no more than 25 m lower, outlined at that height. As in the OS-contour method this follows, a
+is no more than 25 m below the summit's official height, outlined at that height. As in the OS-contour method this follows, a
 neighbouring top only counts if the ridge between stays above the line.
 
 The terrain data rounds off summits a little: tops come out a median of 5 m low (15 m at worst
-in tests). So the 25 m is measured from the data's own top, not the official height. Treat the outline
-as a guide, not a survey.
+in tests). That's why the 25 m is measured from the official height, not the data's own top, which
+would draw the line too low. If the data's top is higher than the official height, it's used instead.
+If the data's top is less than 5 m above the line, the line goes 5 m below the data's top instead,
+so the zone isn't empty. Treat the outline as a guide, not a survey.
 
 Each zone is worked out once. When you can edit (local or GitHub mode), it's saved in
 `data/zones.json` and read back on later visits; on the public site it's worked out each time

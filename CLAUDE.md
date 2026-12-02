@@ -48,7 +48,7 @@ delete. Change save behaviour there, not in one backend only.
   `defaultGoals`. Saved via `PUT /api/goals` or `github.saveFile`; `cleanGoals` validates it for both.
 - **Activation zones** (`data/zones.json`, `src/lib/zones.js`): `{ [ref]: { v, top, threshold, ring: [[lat, lon]...], truncated? } }`.
   `elevation.js` `activationZone` builds a Mapterhorn height grid (z12, 512 px tiles) and `zoneFromGrid` flood-fills
-  from the top (4-connected, ≥ top − 25 m) and traces it with marching squares. TripView works out missing ones and,
+  from the top (4-connected, ≥ max(official alt, DEM top) − 25 m, but at least 5 m below the DEM top) and traces it with marching squares. TripView works out missing ones and,
   in edit modes, saves them via `PUT /api/zones` (merges) or `github.saveFile`; `cleanZones`/`mergeZones` validate both.
   Bump `ZONE_VERSION` when the method changes so saved zones are redone.
   Surveyed LiDAR zones (`data/zones-lidar.json`, from `sources/az/gm.geojson.gz` via `npm run import-zones`; may have

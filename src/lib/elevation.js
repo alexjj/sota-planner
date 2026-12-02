@@ -6,7 +6,7 @@
 //    closer on summits (tops a median 5 m low, against 15 m), so activation
 //    zones use it.
 import { densify } from './gpx.js';
-import { zoneFromGrid, ZONE_DROP, ZONE_VERSION } from './zones.js';
+import { zoneFromGrid, ZONE_DROP, ZONE_MIN_RISE, ZONE_VERSION } from './zones.js';
 
 const AWS = { name: 'aws', zoom: 13, size: 256, url: (x, y) => `https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/${x}/${y}.png` };
 const MAPTERHORN = { name: 'mapterhorn', zoom: 12, size: 512, url: (x, y) => `https://tiles.mapterhorn.com/12/${x}/${y}.webp` };
@@ -109,11 +109,14 @@ async function heightGrid(src, lat, lon, halfMetres) {
 /**
  * A summit's activation zone: the top is the highest ground within 100 m of
  * the summit's position, and the zone is everything joined to it no lower than
- * 25 m below that. The drop is measured within the terrain data, not from the
- * SOTA height, since the data rounds off tops a little (a few metres, more on
- * sharp ones) and 25 m below the official height would cut the zone short.
- * The search area grows until the zone fits, up to 6.4 km either way.
- * @param summit { lat, lon }
+ * 25 m below the official height (`alt`). The data rounds off tops a little
+ * (5 m on average, about 15 m on sharp ones), so measuring from its own top
+ * would draw the line too low. If the data's top is higher than the official
+ * height, that's used instead. If it never gets within ZONE_MIN_RISE of the
+ * line (very rounded off), the line goes that far below the data's top so the
+ * zone isn't empty. The search area grows until the zone fits, up to 6.4 km
+ * either way.
+ * @param summit { lat, lon, alt? }
  * @returns { v, top, threshold, ring: [[lat, lon], ...], truncated? }
  */
 export async function activationZone(summit) {
@@ -131,7 +134,8 @@ export async function activationZone(summit) {
       }
     }
     const peak = grid.z[top];
-    const threshold = peak - ZONE_DROP;
+    const official = Number.isFinite(summit.alt) ? summit.alt : peak;
+    const threshold = Math.min(Math.max(peak, official) - ZONE_DROP, peak - ZONE_MIN_RISE);
     const zone = zoneFromGrid(grid, top, threshold);
     if (!zone) throw new Error('No ground near the summit is high enough');
     if (!zone.touchesEdge || half >= 6400) {

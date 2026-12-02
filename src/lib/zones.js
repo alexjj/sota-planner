@@ -8,10 +8,14 @@
 import { parseGpx, gpxName, distanceM } from './gpx.js';
 
 /** Bump when the method changes, so older saved zones are worked out again. */
-export const ZONE_VERSION = 1;
+// 2: the line is 25 m below the official height, not the terrain data's top.
+export const ZONE_VERSION = 2;
 
 /** Vertical drop that defines the zone (SOTA General Rules). */
 export const ZONE_DROP = 25;
+
+/** When the terrain's top is far below the official height, the line still goes at least this far below it. */
+export const ZONE_MIN_RISE = 5;
 
 /**
  * The zone in a height grid: cells joined edge to edge (not just at corners)
