@@ -1,0 +1,112 @@
+{
+  "routes": [
+    {
+      "id": "reyn8m2",
+      "name": "",
+      "gpx": "reyn8m2.gpx",
+      "stats": {
+        "distanceKm": 12.05,
+        "ascentM": 731,
+        "descentM": 713,
+        "maxEleM": 896,
+        "start": {
+          "lat": 56.844193,
+          "lon": -3.105243
+        }
+      },
+      "parking": {
+        "label": "Start of GPX route",
+        "lat": 56.844193,
+        "lon": -3.105243
+      },
+      "summits": [
+        "GM/ES-016"
+      ],
+      "hills": [],
+      "drawn": {
+        "points": [
+          {
+            "lat": 56.844196,
+            "lon": -3.105241
+          },
+          {
+            "lat": 56.862044,
+            "lon": -3.090971
+          },
+          {
+            "lat": 56.858795,
+            "lon": -3.029229
+          },
+          {
+            "lat": 56.826107,
+            "lon": -3.047401
+          }
+        ],
+        "modes": [
+          "path",
+          "path",
+          "path"
+        ]
+      }
+    }
+  ],
+  "name": "Tirran with Tim",
+  "tags": [],
+  "notes": "",
+  "links": [],
+  "photos": [],
+  "timetable": {
+    "start": "09:00",
+    "stages": [
+      {
+        "id": "bzclh5",
+        "type": "drive",
+        "label": "",
+        "minutes": 90,
+        "route": "reyn8m2"
+      },
+      {
+        "id": "ly3p4c",
+        "type": "walk",
+        "label": "Walk in",
+        "minutes": 135,
+        "route": "reyn8m2"
+      },
+      {
+        "id": "kkjsb3",
+        "type": "activate",
+        "label": "",
+        "minutes": 40,
+        "summit": "GM/ES-016"
+      },
+      {
+        "id": "x622ll",
+        "type": "walk",
+        "label": "Walk back",
+        "minutes": 65,
+        "route": "reyn8m2"
+      },
+      {
+        "id": "h4x02k",
+        "type": "drive",
+        "label": "To hotel",
+        "minutes": 10
+      },
+      {
+        "id": "aipvpt",
+        "type": "break",
+        "label": "Glen Clova Hotel",
+        "minutes": 60
+      },
+      {
+        "id": "dzwij1",
+        "type": "drive",
+        "label": "Drive home",
+        "minutes": 90
+      }
+    ]
+  },
+  "id": "tirran-with-tim",
+  "updated": "2026-12-06T20:09:29.094Z",
+  "created": "2026-12-06T20:09:29.094Z"
+}
