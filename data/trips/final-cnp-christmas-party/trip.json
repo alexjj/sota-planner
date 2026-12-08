@@ -43,7 +43,7 @@
     }
   ],
   "timetable": {
-    "start": "07:00",
+    "start": "07:30",
     "stages": [
       {
         "id": "btubmz",
@@ -97,6 +97,6 @@
     ]
   },
   "id": "final-cnp-christmas-party",
-  "updated": "2026-11-07T22:03:38.942Z",
+  "updated": "2026-12-08T21:38:40.230Z",
   "created": "2026-11-07T22:00:14.039Z"
 }
