@@ -71,8 +71,10 @@
       }
     }
   ],
-  "name": "Lochnagar with Tim",
-  "tags": [],
+  "name": "Lochnagar",
+  "tags": [
+    "Long day"
+  ],
   "notes": "",
   "links": [],
   "photos": [],
@@ -116,6 +118,6 @@
     ]
   },
   "id": "lochnagar-with-tim",
-  "updated": "2026-12-02T20:35:51.474Z",
+  "updated": "2026-12-08T21:36:50.721Z",
   "created": "2026-12-02T14:59:13.143Z"
 }
