@@ -70,7 +70,7 @@
         "id": "1zvgnu",
         "type": "drive",
         "label": "",
-        "minutes": 105,
+        "minutes": 110,
         "route": "rux4njv"
       },
       {
@@ -95,14 +95,26 @@
         "route": "rux4njv"
       },
       {
+        "id": "r91ohl",
+        "type": "drive",
+        "label": "Drive to LC",
+        "minutes": 55
+      },
+      {
+        "id": "mq993p",
+        "type": "break",
+        "label": "Tea @ Mo's",
+        "minutes": 45
+      },
+      {
         "id": "0e1a90",
         "type": "drive",
         "label": "Drive home",
-        "minutes": 105
+        "minutes": 50
       }
     ]
   },
   "id": "carn-mor-from-chapeltown",
-  "updated": "2026-12-09T22:45:42.833Z",
+  "updated": "2026-12-09T22:57:54.829Z",
   "created": "2026-12-09T22:45:42.833Z"
 }
