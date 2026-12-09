@@ -1,0 +1,137 @@
+{
+  "routes": [
+    {
+      "id": "rued83b",
+      "name": "",
+      "gpx": "rued83b.gpx",
+      "stats": {
+        "distanceKm": 17.7,
+        "ascentM": 881,
+        "descentM": 139,
+        "maxEleM": 1144,
+        "start": {
+          "lat": 57.165398,
+          "lon": -3.234799
+        }
+      },
+      "parking": {
+        "label": "Start of GPX route",
+        "lat": 57.165398,
+        "lon": -3.234799
+      },
+      "summits": [
+        "GM/ES-006"
+      ],
+      "hills": [],
+      "drawn": {
+        "points": [
+          {
+            "lat": 57.165399,
+            "lon": -3.234798
+          },
+          {
+            "lat": 57.148769,
+            "lon": -3.361806
+          },
+          {
+            "lat": 57.110486,
+            "lon": -3.401513
+          },
+          {
+            "lat": 57.108802,
+            "lon": -3.409731
+          },
+          {
+            "lat": 57.10526,
+            "lon": -3.422949
+          },
+          {
+            "lat": 57.102999,
+            "lon": -3.431404
+          },
+          {
+            "lat": 57.099362,
+            "lon": -3.434622
+          }
+        ],
+        "modes": [
+          "path",
+          "path",
+          "line",
+          "line",
+          "line",
+          "line"
+        ]
+      },
+      "bikeDrops": [
+        {
+          "lat": 57.148771,
+          "lon": -3.361865
+        }
+      ]
+    }
+  ],
+  "name": "Ben Avon from NE",
+  "tags": [
+    "Bike"
+  ],
+  "notes": "",
+  "links": [],
+  "photos": [],
+  "timetable": {
+    "start": "08:00",
+    "stages": [
+      {
+        "id": "zxytzc",
+        "type": "drive",
+        "label": "",
+        "minutes": 80,
+        "route": "rued83b"
+      },
+      {
+        "id": "u3pdxp",
+        "type": "cycle",
+        "label": "Cycle in",
+        "minutes": 45,
+        "route": "rued83b"
+      },
+      {
+        "id": "e38cdc",
+        "type": "walk",
+        "label": "Walk in",
+        "minutes": 140,
+        "route": "rued83b"
+      },
+      {
+        "id": "ru0xos",
+        "type": "activate",
+        "label": "",
+        "minutes": 40,
+        "summit": "GM/ES-006"
+      },
+      {
+        "id": "6pdpnh",
+        "type": "walk",
+        "label": "Walk back to the bike",
+        "minutes": 110,
+        "route": "rued83b"
+      },
+      {
+        "id": "eum2m7",
+        "type": "cycle",
+        "label": "Cycle out",
+        "minutes": 45,
+        "route": "rued83b"
+      },
+      {
+        "id": "rkq5ij",
+        "type": "drive",
+        "label": "Drive home",
+        "minutes": 80
+      }
+    ]
+  },
+  "id": "ben-avon-from-ne",
+  "updated": "2026-12-09T22:37:59.626Z",
+  "created": "2026-12-09T22:37:59.626Z"
+}
