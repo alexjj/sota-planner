@@ -1,0 +1,108 @@
+{
+  "routes": [
+    {
+      "id": "rux4njv",
+      "name": "",
+      "gpx": "rux4njv.gpx",
+      "stats": {
+        "distanceKm": 4.05,
+        "ascentM": 465,
+        "descentM": 18,
+        "maxEleM": 803,
+        "start": {
+          "lat": 57.273046,
+          "lon": -3.257947
+        }
+      },
+      "parking": {
+        "label": "Start of GPX route",
+        "lat": 57.273046,
+        "lon": -3.257947
+      },
+      "summits": [
+        "GM/ES-029"
+      ],
+      "hills": [],
+      "company": "fraser",
+      "drawn": {
+        "points": [
+          {
+            "lat": 57.273044,
+            "lon": -3.257948
+          },
+          {
+            "lat": 57.262651,
+            "lon": -3.229058
+          },
+          {
+            "lat": 57.262837,
+            "lon": -3.226182
+          },
+          {
+            "lat": 57.249815,
+            "lon": -3.218286
+          }
+        ],
+        "modes": [
+          "path",
+          "line",
+          "path"
+        ]
+      }
+    }
+  ],
+  "name": "Carn Mor from Chapeltown",
+  "tags": [
+    "Friday"
+  ],
+  "notes": "",
+  "links": [],
+  "photos": [
+    {
+      "file": "mxgpouw1-z6xs-pasted.jpg",
+      "caption": "Car park"
+    }
+  ],
+  "timetable": {
+    "start": "09:00",
+    "stages": [
+      {
+        "id": "1zvgnu",
+        "type": "drive",
+        "label": "",
+        "minutes": 105,
+        "route": "rux4njv"
+      },
+      {
+        "id": "pu54gz",
+        "type": "walk",
+        "label": "Walk in",
+        "minutes": 75,
+        "route": "rux4njv"
+      },
+      {
+        "id": "h3v948",
+        "type": "activate",
+        "label": "",
+        "minutes": 40,
+        "summit": "GM/ES-029"
+      },
+      {
+        "id": "hggud2",
+        "type": "walk",
+        "label": "Walk back",
+        "minutes": 65,
+        "route": "rux4njv"
+      },
+      {
+        "id": "0e1a90",
+        "type": "drive",
+        "label": "Drive home",
+        "minutes": 105
+      }
+    ]
+  },
+  "id": "carn-mor-from-chapeltown",
+  "updated": "2026-12-09T22:45:42.833Z",
+  "created": "2026-12-09T22:45:42.833Z"
+}
