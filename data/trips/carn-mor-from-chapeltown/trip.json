@@ -5,9 +5,9 @@
       "name": "",
       "gpx": "rux4njv.gpx",
       "stats": {
-        "distanceKm": 4.05,
-        "ascentM": 465,
-        "descentM": 18,
+        "distanceKm": 11.16,
+        "ascentM": 520,
+        "descentM": 515,
         "maxEleM": 803,
         "start": {
           "lat": 57.273046,
@@ -41,11 +41,46 @@
           {
             "lat": 57.249815,
             "lon": -3.218286
+          },
+          {
+            "lat": 57.254085,
+            "lon": -3.211141
+          },
+          {
+            "lat": 57.256267,
+            "lon": -3.207107
+          },
+          {
+            "lat": 57.254364,
+            "lon": -3.199983
+          },
+          {
+            "lat": 57.254781,
+            "lon": -3.196635
+          },
+          {
+            "lat": 57.257428,
+            "lon": -3.193889
+          },
+          {
+            "lat": 57.267541,
+            "lon": -3.232276
+          },
+          {
+            "lat": 57.27307,
+            "lon": -3.257851
           }
         ],
         "modes": [
           "path",
           "line",
+          "path",
+          "line",
+          "line",
+          "line",
+          "line",
+          "line",
+          "path",
           "path"
         ]
       }
@@ -91,7 +126,7 @@
         "id": "hggud2",
         "type": "walk",
         "label": "Walk back",
-        "minutes": 65,
+        "minutes": 100,
         "route": "rux4njv"
       },
       {
@@ -115,6 +150,6 @@
     ]
   },
   "id": "carn-mor-from-chapeltown",
-  "updated": "2026-12-09T22:57:54.829Z",
+  "updated": "2026-12-10T08:58:41.319Z",
   "created": "2026-12-09T22:45:42.833Z"
 }
