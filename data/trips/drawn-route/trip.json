@@ -1,0 +1,261 @@
+{
+  "routes": [
+    {
+      "id": "r8yup32",
+      "name": "",
+      "gpx": "r8yup32.gpx",
+      "stats": {
+        "distanceKm": 1.52,
+        "ascentM": 148,
+        "descentM": 9,
+        "maxEleM": 283,
+        "start": {
+          "lat": 56.376091,
+          "lon": -3.116998
+        }
+      },
+      "parking": {
+        "label": "Start of GPX route",
+        "lat": 56.376091,
+        "lon": -3.116998
+      },
+      "summits": [
+        "GM/SS-262"
+      ],
+      "hills": [],
+      "drawn": {
+        "points": [
+          {
+            "lat": 56.376078,
+            "lon": -3.11699
+          },
+          {
+            "lat": 56.369128,
+            "lon": -3.126694
+          }
+        ],
+        "modes": [
+          "path"
+        ]
+      }
+    },
+    {
+      "id": "r26t0y0",
+      "name": "",
+      "gpx": "r26t0y0.gpx",
+      "stats": {
+        "distanceKm": 1.86,
+        "ascentM": 129,
+        "descentM": 0,
+        "maxEleM": 221,
+        "start": {
+          "lat": 56.32913,
+          "lon": -3.073577
+        }
+      },
+      "parking": {
+        "label": "Start of GPX route",
+        "lat": 56.32913,
+        "lon": -3.073577
+      },
+      "summits": [
+        "GM/SS-277"
+      ],
+      "hills": [],
+      "drawn": {
+        "points": [
+          {
+            "lat": 56.329131,
+            "lon": -3.073575
+          },
+          {
+            "lat": 56.33289,
+            "lon": -3.071516
+          },
+          {
+            "lat": 56.334889,
+            "lon": -3.078253
+          },
+          {
+            "lat": 56.335864,
+            "lon": -3.083661
+          }
+        ],
+        "modes": [
+          "path",
+          "path",
+          "path"
+        ]
+      }
+    },
+    {
+      "id": "r9gvahj",
+      "name": "Drawn route",
+      "gpx": "r9gvahj.gpx",
+      "stats": {
+        "distanceKm": 1.61,
+        "ascentM": 146,
+        "descentM": 0,
+        "maxEleM": 224,
+        "start": {
+          "lat": 56.326251,
+          "lon": -3.178344
+        }
+      },
+      "parking": {
+        "label": "Start of GPX route",
+        "lat": 56.326251,
+        "lon": -3.178344
+      },
+      "summits": [
+        "GM/SS-275"
+      ],
+      "hills": [],
+      "drawn": {
+        "points": [
+          {
+            "lat": 56.326249,
+            "lon": -3.178364
+          },
+          {
+            "lat": 56.322371,
+            "lon": -3.166927
+          },
+          {
+            "lat": 56.326309,
+            "lon": -3.166155
+          },
+          {
+            "lat": 56.326249,
+            "lon": -3.166927
+          }
+        ],
+        "modes": [
+          "path",
+          "path",
+          "path"
+        ]
+      }
+    }
+  ],
+  "name": "Drawn route",
+  "tags": [],
+  "notes": "",
+  "links": [],
+  "photos": [
+    {
+      "file": "mxpb6t61-3mgu-pasted.jpg",
+      "caption": "Norman Law parking"
+    },
+    {
+      "file": "mxpav7qc-4994-pasted.jpg",
+      "caption": "Mount Hill parking on left"
+    },
+    {
+      "file": "mxpb848a-8d7h-pasted.jpg",
+      "caption": "Cairnie Hill"
+    },
+    {
+      "file": "mxpbdfv7-uiyx-pasted.jpg",
+      "caption": "Alt. Mount Hill Parking at start"
+    }
+  ],
+  "timetable": {
+    "start": "09:00",
+    "stages": [
+      {
+        "id": "9adoto",
+        "type": "drive",
+        "label": "From Olympia",
+        "minutes": 15,
+        "route": "r8yup32"
+      },
+      {
+        "id": "r3pemu",
+        "type": "walk",
+        "label": "Walk in",
+        "minutes": 25,
+        "route": "r8yup32"
+      },
+      {
+        "id": "03mbpw",
+        "type": "activate",
+        "label": "",
+        "minutes": 40,
+        "summit": "GM/SS-262"
+      },
+      {
+        "id": "5ov10o",
+        "type": "walk",
+        "label": "Walk back",
+        "minutes": 20,
+        "route": "r8yup32"
+      },
+      {
+        "id": "60s55x",
+        "type": "drive",
+        "label": "",
+        "minutes": 10,
+        "route": "r26t0y0"
+      },
+      {
+        "id": "29gokr",
+        "type": "walk",
+        "label": "Walk in",
+        "minutes": 30,
+        "route": "r26t0y0"
+      },
+      {
+        "id": "f6yyod",
+        "type": "activate",
+        "label": "",
+        "minutes": 40,
+        "summit": "GM/SS-277"
+      },
+      {
+        "id": "vdq7wc",
+        "type": "walk",
+        "label": "Walk back",
+        "minutes": 25,
+        "route": "r26t0y0"
+      },
+      {
+        "id": "3ronv4",
+        "type": "drive",
+        "label": "",
+        "minutes": 15,
+        "route": "r9gvahj"
+      },
+      {
+        "id": "4ygk25",
+        "type": "walk",
+        "label": "Walk in",
+        "minutes": 30,
+        "route": "r9gvahj"
+      },
+      {
+        "id": "0m4dku",
+        "type": "activate",
+        "label": "",
+        "minutes": 40,
+        "summit": "GM/SS-275"
+      },
+      {
+        "id": "vxuea6",
+        "type": "walk",
+        "label": "Walk back",
+        "minutes": 20,
+        "route": "r9gvahj"
+      },
+      {
+        "id": "6glh26",
+        "type": "drive",
+        "label": "Drive home",
+        "minutes": 120
+      }
+    ]
+  },
+  "id": "drawn-route",
+  "updated": "2026-12-15T23:10:29.079Z",
+  "created": "2026-12-15T23:10:29.079Z"
+}

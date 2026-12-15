@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="SOTA Trip Planner" xmlns="http://www.topografix.com/GPX/1/1">
+  <trk>
+    <name>Drawn route</name>
+    <src>Drawn in SOTA Trip Planner (paths: BRouter, OpenStreetMap contributors)</src>
+    <trkseg>
+      <trkpt lat="56.326251" lon="-3.178344"><ele>77.5</ele></trkpt>
+      <trkpt lat="56.326215" lon="-3.178329"><ele>77.8</ele></trkpt>
+      <trkpt lat="56.325286" lon="-3.177872"><ele>78.5</ele></trkpt>
+      <trkpt lat="56.324662" lon="-3.1777"><ele>80.3</ele></trkpt>
+      <trkpt lat="56.324732" lon="-3.177224"><ele>81.8</ele></trkpt>
+      <trkpt lat="56.324707" lon="-3.177002"><ele>83.5</ele></trkpt>
+      <trkpt lat="56.32472" lon="-3.176525"><ele>87.5</ele></trkpt>
+      <trkpt lat="56.32468" lon="-3.176341"><ele>90</ele></trkpt>
+      <trkpt lat="56.324607" lon="-3.176239"><ele>92</ele></trkpt>
+      <trkpt lat="56.324028" lon="-3.175693"><ele>106</ele></trkpt>
+      <trkpt lat="56.323951" lon="-3.17562"><ele>107.5</ele></trkpt>
+      <trkpt lat="56.323717" lon="-3.175208"><ele>114.5</ele></trkpt>
+      <trkpt lat="56.323644" lon="-3.175133"><ele>116</ele></trkpt>
+      <trkpt lat="56.32344" lon="-3.175"><ele>117.3</ele></trkpt>
+      <trkpt lat="56.321809" lon="-3.173386"><ele>128</ele></trkpt>
+      <trkpt lat="56.321911" lon="-3.172135"><ele>141.5</ele></trkpt>
+      <trkpt lat="56.322024" lon="-3.170954"><ele>155</ele></trkpt>
+      <trkpt lat="56.322031" lon="-3.170646"><ele>157.8</ele></trkpt>
+      <trkpt lat="56.322078" lon="-3.169774"><ele>165.3</ele></trkpt>
+      <trkpt lat="56.322064" lon="-3.168399"><ele>180.5</ele></trkpt>
+      <trkpt lat="56.322018" lon="-3.167995"><ele>184.5</ele></trkpt>
+      <trkpt lat="56.322048" lon="-3.167716"><ele>186.8</ele></trkpt>
+      <trkpt lat="56.322193" lon="-3.167455"><ele>191</ele></trkpt>
+      <trkpt lat="56.322324" lon="-3.167091"><ele>195</ele></trkpt>
+      <trkpt lat="56.322373" lon="-3.16693"><ele>196.5</ele></trkpt>
+      <trkpt lat="56.322403" lon="-3.16683"><ele>196.5</ele></trkpt>
+      <trkpt lat="56.322824" lon="-3.16666"><ele>200</ele></trkpt>
+      <trkpt lat="56.322899" lon="-3.166508"><ele>203</ele></trkpt>
+      <trkpt lat="56.322918" lon="-3.166283"><ele>205</ele></trkpt>
+      <trkpt lat="56.322965" lon="-3.166182"><ele>206.8</ele></trkpt>
+      <trkpt lat="56.323077" lon="-3.166038"><ele>210.5</ele></trkpt>
+      <trkpt lat="56.323242" lon="-3.165771"><ele>214.5</ele></trkpt>
+      <trkpt lat="56.323347" lon="-3.165471"><ele>218</ele></trkpt>
+      <trkpt lat="56.323476" lon="-3.165399"><ele>219.3</ele></trkpt>
+      <trkpt lat="56.323758" lon="-3.165547"><ele>220.5</ele></trkpt>
+      <trkpt lat="56.324532" lon="-3.166013"><ele>217</ele></trkpt>
+      <trkpt lat="56.324713" lon="-3.166"><ele>217.8</ele></trkpt>
+      <trkpt lat="56.324888" lon="-3.165966"><ele>217.3</ele></trkpt>
+      <trkpt lat="56.325093" lon="-3.166127"><ele>217.3</ele></trkpt>
+      <trkpt lat="56.32547" lon="-3.16622"><ele>217.3</ele></trkpt>
+      <trkpt lat="56.325599" lon="-3.166154"><ele>217</ele></trkpt>
+      <trkpt lat="56.325911" lon="-3.16623"><ele>218</ele></trkpt>
+      <trkpt lat="56.326061" lon="-3.166184"><ele>219.8</ele></trkpt>
+      <trkpt lat="56.326185" lon="-3.166091"><ele>220.8</ele></trkpt>
+      <trkpt lat="56.32631" lon="-3.166144"><ele>223.5</ele></trkpt>
+      <trkpt lat="56.326345" lon="-3.166158"><ele>223.5</ele></trkpt>
+      <trkpt lat="56.326456" lon="-3.166273"><ele>223</ele></trkpt>
+      <trkpt lat="56.326249" lon="-3.166927"></trkpt>
+    </trkseg>
+  </trk>
+</gpx>
