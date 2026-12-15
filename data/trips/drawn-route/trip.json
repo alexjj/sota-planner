@@ -40,55 +40,6 @@
       }
     },
     {
-      "id": "r9gvahj",
-      "name": "Drawn route",
-      "gpx": "r9gvahj.gpx",
-      "stats": {
-        "distanceKm": 1.61,
-        "ascentM": 146,
-        "descentM": 0,
-        "maxEleM": 224,
-        "start": {
-          "lat": 56.326251,
-          "lon": -3.178344
-        }
-      },
-      "parking": {
-        "label": "Start of GPX route",
-        "lat": 56.326251,
-        "lon": -3.178344
-      },
-      "summits": [
-        "GM/SS-275"
-      ],
-      "hills": [],
-      "drawn": {
-        "points": [
-          {
-            "lat": 56.326249,
-            "lon": -3.178364
-          },
-          {
-            "lat": 56.322371,
-            "lon": -3.166927
-          },
-          {
-            "lat": 56.326309,
-            "lon": -3.166155
-          },
-          {
-            "lat": 56.326249,
-            "lon": -3.166927
-          }
-        ],
-        "modes": [
-          "path",
-          "path",
-          "path"
-        ]
-      }
-    },
-    {
       "id": "r26t0y0",
       "name": "",
       "gpx": "r26t0y0.gpx",
@@ -136,6 +87,55 @@
           "path"
         ]
       }
+    },
+    {
+      "id": "r9gvahj",
+      "name": "Drawn route",
+      "gpx": "r9gvahj.gpx",
+      "stats": {
+        "distanceKm": 1.61,
+        "ascentM": 146,
+        "descentM": 0,
+        "maxEleM": 224,
+        "start": {
+          "lat": 56.326251,
+          "lon": -3.178344
+        }
+      },
+      "parking": {
+        "label": "Start of GPX route",
+        "lat": 56.326251,
+        "lon": -3.178344
+      },
+      "summits": [
+        "GM/SS-275"
+      ],
+      "hills": [],
+      "drawn": {
+        "points": [
+          {
+            "lat": 56.326249,
+            "lon": -3.178364
+          },
+          {
+            "lat": 56.322371,
+            "lon": -3.166927
+          },
+          {
+            "lat": 56.326309,
+            "lon": -3.166155
+          },
+          {
+            "lat": 56.326249,
+            "lon": -3.166927
+          }
+        ],
+        "modes": [
+          "path",
+          "path",
+          "path"
+        ]
+      }
     }
   ],
   "name": "Drawn route",
@@ -164,98 +164,98 @@
     "start": "09:00",
     "stages": [
       {
-        "id": "3z1u5l",
+        "id": "r6q673",
         "type": "drive",
         "label": "",
         "minutes": 20,
         "route": "r8yup32"
       },
       {
-        "id": "m7ffn1",
+        "id": "vj15dv",
         "type": "walk",
         "label": "Walk in",
         "minutes": 25,
         "route": "r8yup32"
       },
       {
-        "id": "1wywl8",
+        "id": "jesvic",
         "type": "activate",
         "label": "",
         "minutes": 40,
         "summit": "GM/SS-262"
       },
       {
-        "id": "1iwdk1",
+        "id": "1r4nbm",
         "type": "walk",
         "label": "Walk back",
         "minutes": 20,
         "route": "r8yup32"
       },
       {
-        "id": "r86sgd",
-        "type": "drive",
-        "label": "",
-        "minutes": 15,
-        "route": "r9gvahj"
-      },
-      {
-        "id": "xnyup7",
-        "type": "walk",
-        "label": "Walk in",
-        "minutes": 30,
-        "route": "r9gvahj"
-      },
-      {
-        "id": "pp4rgk",
-        "type": "activate",
-        "label": "",
-        "minutes": 40,
-        "summit": "GM/SS-275"
-      },
-      {
-        "id": "oubgit",
-        "type": "walk",
-        "label": "Walk back",
-        "minutes": 20,
-        "route": "r9gvahj"
-      },
-      {
-        "id": "9g293n",
+        "id": "3igrlq",
         "type": "drive",
         "label": "",
         "minutes": 15,
         "route": "r26t0y0"
       },
       {
-        "id": "7jwsg3",
+        "id": "yluyw5",
         "type": "walk",
         "label": "Walk in",
         "minutes": 30,
         "route": "r26t0y0"
       },
       {
-        "id": "vbudip",
+        "id": "fchgr5",
         "type": "activate",
         "label": "",
         "minutes": 40,
         "summit": "GM/SS-277"
       },
       {
-        "id": "q5z3rb",
+        "id": "mpf70k",
         "type": "walk",
         "label": "Walk back",
         "minutes": 25,
         "route": "r26t0y0"
       },
       {
-        "id": "t62n20",
+        "id": "imhy4e",
         "type": "drive",
-        "label": "Drive home",
+        "label": "",
+        "minutes": 15,
+        "route": "r9gvahj"
+      },
+      {
+        "id": "l0m8sx",
+        "type": "walk",
+        "label": "Walk in",
+        "minutes": 30,
+        "route": "r9gvahj"
+      },
+      {
+        "id": "rp5heu",
+        "type": "activate",
+        "label": "",
+        "minutes": 40,
+        "summit": "GM/SS-275"
+      },
+      {
+        "id": "jva19r",
+        "type": "walk",
+        "label": "Walk back",
+        "minutes": 20,
+        "route": "r9gvahj"
+      },
+      {
+        "id": "wsgx93",
+        "type": "drive",
+        "label": "Drive Dundee",
         "minutes": 20
       }
     ]
   },
   "id": "drawn-route",
-  "updated": "2026-12-15T23:13:38.289Z",
+  "updated": "2026-12-15T23:19:46.813Z",
   "created": "2026-12-15T23:10:29.079Z"
 }
