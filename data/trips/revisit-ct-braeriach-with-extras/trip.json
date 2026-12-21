@@ -1,0 +1,32 @@
+{
+  "routes": [
+    {
+      "id": "r7srtmh",
+      "name": "",
+      "gpx": null,
+      "stats": null,
+      "parking": null,
+      "summits": [
+        "GM/ES-003"
+      ],
+      "hills": []
+    }
+  ],
+  "name": "Revisit CT & Braeriach with extras",
+  "tags": [],
+  "notes": "Hoping to do something different, and visit Lochan Uaine, and a look at the Garbh shelter",
+  "links": [],
+  "photos": [
+    {
+      "file": "mxxnfse2-mwll-pasted.jpg",
+      "caption": "Alt. route up CT"
+    }
+  ],
+  "timetable": {
+    "start": "07:00",
+    "stages": []
+  },
+  "id": "revisit-ct-braeriach-with-extras",
+  "updated": "2026-12-21T19:11:28.565Z",
+  "created": "2026-12-21T19:11:28.565Z"
+}
