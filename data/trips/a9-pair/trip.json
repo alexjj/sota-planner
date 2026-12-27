@@ -1,0 +1,177 @@
+{
+  "routes": [
+    {
+      "id": "rwpvt75",
+      "name": "",
+      "gpx": "rwpvt75.gpx",
+      "stats": {
+        "distanceKm": 2.38,
+        "ascentM": 191,
+        "descentM": 6,
+        "maxEleM": 473,
+        "start": {
+          "lat": 57.394323,
+          "lon": -4.125415
+        }
+      },
+      "parking": {
+        "label": "Start of GPX route",
+        "lat": 57.394323,
+        "lon": -4.125415
+      },
+      "summits": [
+        "GM/CS-109"
+      ],
+      "hills": [],
+      "drawn": {
+        "points": [
+          {
+            "lat": 57.394353,
+            "lon": -4.125286
+          },
+          {
+            "lat": 57.395478,
+            "lon": -4.126262
+          },
+          {
+            "lat": 57.39529,
+            "lon": -4.125077
+          },
+          {
+            "lat": 57.391696,
+            "lon": -4.122545
+          },
+          {
+            "lat": 57.388126,
+            "lon": -4.106569
+          },
+          {
+            "lat": 57.392925,
+            "lon": -4.102449
+          }
+        ],
+        "modes": [
+          "path",
+          "path",
+          "path",
+          "path",
+          "line"
+        ]
+      }
+    },
+    {
+      "id": "rohlqbh",
+      "name": "A9 Pair",
+      "gpx": "rohlqbh.gpx",
+      "stats": {
+        "distanceKm": 3.45,
+        "ascentM": 310,
+        "descentM": 0,
+        "maxEleM": 614,
+        "start": {
+          "lat": 57.379215,
+          "lon": -4.051085
+        }
+      },
+      "parking": {
+        "label": "Start of GPX route",
+        "lat": 57.379215,
+        "lon": -4.051085
+      },
+      "summits": [
+        "GM/CS-096"
+      ],
+      "hills": [],
+      "drawn": {
+        "points": [
+          {
+            "lat": 57.379205,
+            "lon": -4.05109
+          },
+          {
+            "lat": 57.361802,
+            "lon": -4.089832
+          }
+        ],
+        "modes": [
+          "path"
+        ]
+      }
+    }
+  ],
+  "name": "A9 Pair",
+  "tags": [],
+  "notes": "Need to drive to B851 to turn on A9",
+  "links": [],
+  "photos": [],
+  "timetable": {
+    "start": "07:00",
+    "stages": [
+      {
+        "id": "0y1hcs",
+        "type": "drive",
+        "label": "",
+        "minutes": 160,
+        "route": "rwpvt75"
+      },
+      {
+        "id": "3vujdo",
+        "type": "walk",
+        "label": "Walk in",
+        "minutes": 40,
+        "route": "rwpvt75"
+      },
+      {
+        "id": "l97r87",
+        "type": "activate",
+        "label": "",
+        "minutes": 40,
+        "summit": "GM/CS-109"
+      },
+      {
+        "id": "jjep7h",
+        "type": "walk",
+        "label": "Walk back",
+        "minutes": 35,
+        "route": "rwpvt75"
+      },
+      {
+        "id": "ngt5nn",
+        "type": "drive",
+        "label": "",
+        "minutes": 10,
+        "route": "rohlqbh"
+      },
+      {
+        "id": "xrpj6i",
+        "type": "walk",
+        "label": "Walk in",
+        "minutes": 60,
+        "route": "rohlqbh"
+      },
+      {
+        "id": "2u7f7n",
+        "type": "activate",
+        "label": "",
+        "minutes": 40,
+        "summit": "GM/CS-096"
+      },
+      {
+        "id": "d7h0f2",
+        "type": "walk",
+        "label": "Walk back",
+        "minutes": 50,
+        "route": "rohlqbh"
+      },
+      {
+        "id": "4at9yv",
+        "type": "drive",
+        "label": "Drive home",
+        "minutes": 150
+      }
+    ]
+  },
+  "id": "a9-pair",
+  "updated": "2026-12-27T21:56:30.941Z",
+  "created": "2026-12-27T21:56:30.941Z"
+}
