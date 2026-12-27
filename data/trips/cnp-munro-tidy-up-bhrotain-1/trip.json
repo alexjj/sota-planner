@@ -1,0 +1,194 @@
+{
+  "routes": [
+    {
+      "id": "r3zfo7q",
+      "name": "",
+      "gpx": "r3zfo7q.gpx",
+      "stats": {
+        "distanceKm": 33.79,
+        "ascentM": 934,
+        "descentM": 934,
+        "maxEleM": 1155,
+        "start": {
+          "lat": 56.989743,
+          "lon": -3.544318
+        }
+      },
+      "parking": {
+        "label": "Start of GPX route",
+        "lat": 56.989743,
+        "lon": -3.544318
+      },
+      "summits": [
+        "GM/ES-007"
+      ],
+      "hills": [
+        549
+      ],
+      "drawn": {
+        "points": [
+          {
+            "lat": 56.989733,
+            "lon": -3.544335
+          },
+          {
+            "lat": 56.988868,
+            "lon": -3.550451
+          },
+          {
+            "lat": 56.977487,
+            "lon": -3.62287
+          },
+          {
+            "lat": 57.002762,
+            "lon": -3.670603
+          },
+          {
+            "lat": 57.001982,
+            "lon": -3.676729
+          },
+          {
+            "lat": 57.002169,
+            "lon": -3.686728
+          },
+          {
+            "lat": 57.001877,
+            "lon": -3.699453
+          },
+          {
+            "lat": 57.002193,
+            "lon": -3.710289
+          },
+          {
+            "lat": 57.009823,
+            "lon": -3.723807
+          },
+          {
+            "lat": 57.0268,
+            "lon": -3.75007
+          },
+          {
+            "lat": 57.024676,
+            "lon": -3.747625
+          },
+          {
+            "lat": 57.023041,
+            "lon": -3.740544
+          },
+          {
+            "lat": 57.024513,
+            "lon": -3.735352
+          },
+          {
+            "lat": 57.027759,
+            "lon": -3.725309
+          },
+          {
+            "lat": 57.009514,
+            "lon": -3.670592
+          },
+          {
+            "lat": 57.003274,
+            "lon": -3.670335
+          },
+          {
+            "lat": 56.989829,
+            "lon": -3.54425
+          }
+        ],
+        "modes": [
+          "path",
+          "path",
+          "path",
+          "path",
+          "path",
+          "path",
+          "line",
+          "path",
+          "path",
+          "line",
+          "line",
+          "line",
+          "line",
+          "path",
+          "path",
+          "path"
+        ]
+      },
+      "bikeDrops": [
+        {
+          "lat": 57.002634,
+          "lon": -3.670563
+        }
+      ]
+    }
+  ],
+  "name": "CNP Munro tidy up - Bhrotain + 1",
+  "tags": [],
+  "notes": "",
+  "links": [],
+  "photos": [],
+  "timetable": {
+    "start": "07:00",
+    "stages": [
+      {
+        "id": "8crt1v",
+        "type": "drive",
+        "label": "",
+        "minutes": 100,
+        "route": "r3zfo7q"
+      },
+      {
+        "id": "qfay64",
+        "type": "cycle",
+        "label": "Cycle in",
+        "minutes": 40,
+        "route": "r3zfo7q"
+      },
+      {
+        "id": "tir92u",
+        "type": "walk",
+        "label": "Walk in",
+        "minutes": 90,
+        "route": "r3zfo7q"
+      },
+      {
+        "id": "go02c2",
+        "type": "activate",
+        "label": "",
+        "minutes": 40,
+        "summit": "GM/ES-007"
+      },
+      {
+        "id": "8vqy9v",
+        "type": "walk",
+        "label": "Walk to Monadh Mor",
+        "minutes": 45,
+        "route": "r3zfo7q"
+      },
+      {
+        "id": "44yiv3",
+        "type": "walk",
+        "label": "Walk back to the bike",
+        "minutes": 100,
+        "route": "r3zfo7q"
+      },
+      {
+        "id": "fkxz91",
+        "type": "cycle",
+        "label": "Cycle out",
+        "minutes": 30,
+        "route": "r3zfo7q"
+      },
+      {
+        "id": "uzdbq9",
+        "type": "drive",
+        "label": "Drive home",
+        "minutes": 100
+      }
+    ]
+  },
+  "id": "cnp-munro-tidy-up-bhrotain-1",
+  "updated": "2026-12-27T19:29:51.938Z",
+  "created": "2026-12-27T19:29:51.938Z"
+}
