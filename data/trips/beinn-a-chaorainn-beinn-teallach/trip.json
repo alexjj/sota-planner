@@ -1,0 +1,100 @@
+{
+  "routes": [
+    {
+      "id": "ruqr29e",
+      "name": "",
+      "gpx": "ruqr29e.gpx",
+      "stats": {
+        "distanceKm": 16.36,
+        "ascentM": 1140,
+        "descentM": 1140,
+        "maxEleM": 1048,
+        "start": {
+          "lat": 56.895108,
+          "lon": -4.665528
+        }
+      },
+      "parking": {
+        "label": "Start of GPX route",
+        "lat": 56.895108,
+        "lon": -4.665528
+      },
+      "summits": [
+        "GM/CS-012",
+        "GM/CS-044"
+      ],
+      "hills": []
+    }
+  ],
+  "name": "Beinn A Chaorainn Beinn Teallach",
+  "tags": [],
+  "notes": "",
+  "links": [
+    {
+      "label": "Route",
+      "url": "https://www.plotaroute.com/route/3512103"
+    }
+  ],
+  "photos": [
+    {
+      "file": "my6f9mc7-zv9q-pasted.jpg",
+      "caption": "Layby parking"
+    }
+  ],
+  "timetable": {
+    "start": "07:00",
+    "stages": [
+      {
+        "id": "mijzm5",
+        "type": "drive",
+        "label": "",
+        "minutes": 195,
+        "route": "ruqr29e"
+      },
+      {
+        "id": "ew9djy",
+        "type": "walk",
+        "label": "Walk in",
+        "minutes": 125,
+        "route": "ruqr29e"
+      },
+      {
+        "id": "0jdde2",
+        "type": "activate",
+        "label": "",
+        "minutes": 40,
+        "summit": "GM/CS-012"
+      },
+      {
+        "id": "5n1pgp",
+        "type": "walk",
+        "label": "Walk to Beinn Teallach",
+        "minutes": 85,
+        "route": "ruqr29e"
+      },
+      {
+        "id": "ievpm2",
+        "type": "activate",
+        "label": "",
+        "minutes": 40,
+        "summit": "GM/CS-044"
+      },
+      {
+        "id": "1mkwnp",
+        "type": "walk",
+        "label": "Walk out",
+        "minutes": 85,
+        "route": "ruqr29e"
+      },
+      {
+        "id": "lnl5ul",
+        "type": "drive",
+        "label": "Drive home",
+        "minutes": 195
+      }
+    ]
+  },
+  "id": "beinn-a-chaorainn-beinn-teallach",
+  "updated": "2026-12-27T22:30:59.133Z",
+  "created": "2026-12-27T22:30:59.133Z"
+}
