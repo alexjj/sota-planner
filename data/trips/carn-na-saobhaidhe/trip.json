@@ -1,0 +1,98 @@
+{
+  "routes": [
+    {
+      "id": "rqpdkz7",
+      "name": "",
+      "gpx": "rqpdkz7.gpx",
+      "stats": {
+        "distanceKm": 14.17,
+        "ascentM": 435,
+        "descentM": 17,
+        "maxEleM": 809,
+        "start": {
+          "lat": 57.235242,
+          "lon": -4.137085
+        }
+      },
+      "parking": {
+        "label": "Start of GPX route",
+        "lat": 57.235242,
+        "lon": -4.137085
+      },
+      "summits": [
+        "GM/CS-074"
+      ],
+      "hills": [],
+      "bikeDrops": [
+        {
+          "lat": 57.192355,
+          "lon": -4.260228
+        }
+      ]
+    }
+  ],
+  "name": "Carn na Saobhaidhe",
+  "tags": [
+    "Bike",
+    "Corbett"
+  ],
+  "notes": "",
+  "links": [],
+  "photos": [],
+  "timetable": {
+    "start": "07:00",
+    "stages": [
+      {
+        "id": "6nyck9",
+        "type": "drive",
+        "label": "",
+        "minutes": 155,
+        "route": "rqpdkz7"
+      },
+      {
+        "id": "9nmadd",
+        "type": "cycle",
+        "label": "Cycle in",
+        "minutes": 55,
+        "route": "rqpdkz7"
+      },
+      {
+        "id": "c0uv5q",
+        "type": "walk",
+        "label": "Walk in",
+        "minutes": 55,
+        "route": "rqpdkz7"
+      },
+      {
+        "id": "iw0cik",
+        "type": "activate",
+        "label": "",
+        "minutes": 40,
+        "summit": "GM/CS-074"
+      },
+      {
+        "id": "85f0cu",
+        "type": "walk",
+        "label": "Walk back to the bike",
+        "minutes": 50,
+        "route": "rqpdkz7"
+      },
+      {
+        "id": "j4thm1",
+        "type": "cycle",
+        "label": "Cycle out",
+        "minutes": 35,
+        "route": "rqpdkz7"
+      },
+      {
+        "id": "w34hh2",
+        "type": "drive",
+        "label": "Drive home",
+        "minutes": 155
+      }
+    ]
+  },
+  "id": "carn-na-saobhaidhe",
+  "updated": "2026-12-27T17:30:05.938Z",
+  "created": "2026-12-27T17:30:05.938Z"
+}
