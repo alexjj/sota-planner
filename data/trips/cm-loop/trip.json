@@ -1,0 +1,97 @@
+{
+  "routes": [
+    {
+      "id": "rjq8pxf",
+      "name": "",
+      "gpx": "rjq8pxf.gpx",
+      "stats": {
+        "distanceKm": 21.02,
+        "ascentM": 1160,
+        "descentM": 1157,
+        "maxEleM": 1126,
+        "start": {
+          "lat": 56.951951,
+          "lon": -4.496027
+        }
+      },
+      "parking": {
+        "label": "Start of GPX route",
+        "lat": 56.951951,
+        "lon": -4.496027
+      },
+      "summits": [
+        "GM/CS-002"
+      ],
+      "hills": [
+        668,
+        662
+      ]
+    }
+  ],
+  "name": "CM loop",
+  "tags": [],
+  "notes": "",
+  "links": [
+    {
+      "label": "Route",
+      "url": "https://www.plotaroute.com/route/3512060"
+    }
+  ],
+  "photos": [],
+  "timetable": {
+    "start": "07:00",
+    "stages": [
+      {
+        "id": "cl8oi7",
+        "type": "drive",
+        "label": "",
+        "minutes": 185,
+        "route": "rjq8pxf"
+      },
+      {
+        "id": "soufss",
+        "type": "walk",
+        "label": "Walk to Carn Liath",
+        "minutes": 100,
+        "route": "rjq8pxf"
+      },
+      {
+        "id": "1b7h5y",
+        "type": "walk",
+        "label": "Walk to Stob Poite Coire Ardair",
+        "minutes": 75,
+        "route": "rjq8pxf"
+      },
+      {
+        "id": "2hxu68",
+        "type": "walk",
+        "label": "Walk to Creag Meagaidh",
+        "minutes": 40,
+        "route": "rjq8pxf"
+      },
+      {
+        "id": "csp389",
+        "type": "activate",
+        "label": "",
+        "minutes": 40,
+        "summit": "GM/CS-002"
+      },
+      {
+        "id": "tp201i",
+        "type": "walk",
+        "label": "Walk out",
+        "minutes": 135,
+        "route": "rjq8pxf"
+      },
+      {
+        "id": "3fe2i0",
+        "type": "drive",
+        "label": "Drive home",
+        "minutes": 185
+      }
+    ]
+  },
+  "id": "cm-loop",
+  "updated": "2026-12-27T20:59:18.626Z",
+  "created": "2026-12-27T20:59:18.626Z"
+}
