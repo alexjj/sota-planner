@@ -61,7 +61,7 @@
     },
     {
       "id": "rohlqbh",
-      "name": "A9 Pair",
+      "name": "",
       "gpx": "rohlqbh.gpx",
       "stats": {
         "distanceKm": 3.45,
@@ -101,7 +101,7 @@
   ],
   "name": "A9 Pair",
   "tags": [],
-  "notes": "Need to drive to B851 to turn on A9",
+  "notes": "Need to drive to B851 to turn on A9.\nIf layby 172 closed can go to 171 and just walk up the hill. But both closed on google maps.",
   "links": [],
   "photos": [],
   "timetable": {
@@ -172,6 +172,6 @@
     ]
   },
   "id": "a9-pair",
-  "updated": "2026-12-27T21:56:30.941Z",
+  "updated": "2026-12-27T21:58:56.771Z",
   "created": "2026-12-27T21:56:30.941Z"
 }
