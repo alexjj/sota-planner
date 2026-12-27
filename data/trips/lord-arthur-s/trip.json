@@ -1,0 +1,76 @@
+{
+  "routes": [
+    {
+      "id": "rnmv2jy",
+      "name": "",
+      "gpx": "rnmv2jy.gpx",
+      "stats": {
+        "distanceKm": 4.04,
+        "ascentM": 312,
+        "descentM": 0,
+        "maxEleM": 516,
+        "start": {
+          "lat": 57.268947,
+          "lon": -2.750455
+        }
+      },
+      "parking": {
+        "label": "Start of GPX route",
+        "lat": 57.268947,
+        "lon": -2.750455
+      },
+      "summits": [
+        "GM/ES-062"
+      ],
+      "hills": [],
+      "terrain": "moderate"
+    }
+  ],
+  "name": "Lord Arthur's",
+  "tags": [],
+  "notes": "",
+  "links": [],
+  "photos": [],
+  "timetable": {
+    "start": "09:00",
+    "stages": [
+      {
+        "id": "2qimzf",
+        "type": "drive",
+        "label": "",
+        "minutes": 55,
+        "route": "rnmv2jy"
+      },
+      {
+        "id": "z7efm7",
+        "type": "walk",
+        "label": "Walk in",
+        "minutes": 65,
+        "route": "rnmv2jy"
+      },
+      {
+        "id": "ewmi1g",
+        "type": "activate",
+        "label": "",
+        "minutes": 40,
+        "summit": "GM/ES-062"
+      },
+      {
+        "id": "jm59b9",
+        "type": "walk",
+        "label": "Walk back",
+        "minutes": 55,
+        "route": "rnmv2jy"
+      },
+      {
+        "id": "csj7pc",
+        "type": "drive",
+        "label": "Drive home",
+        "minutes": 50
+      }
+    ]
+  },
+  "id": "lord-arthur-s",
+  "updated": "2026-12-27T18:33:52.970Z",
+  "created": "2026-12-27T18:33:52.970Z"
+}
