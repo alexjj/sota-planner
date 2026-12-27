@@ -1,0 +1,136 @@
+{
+  "routes": [
+    {
+      "id": "rlk4qsz",
+      "name": "Gairbeinn",
+      "gpx": "rlk4qsz.gpx",
+      "stats": {
+        "distanceKm": 3.57,
+        "ascentM": 545,
+        "descentM": 0,
+        "maxEleM": 884,
+        "start": {
+          "lat": 57.028742,
+          "lon": -4.525681
+        }
+      },
+      "parking": {
+        "label": "Start of GPX route",
+        "lat": 57.028742,
+        "lon": -4.525681
+      },
+      "summits": [
+        "GM/CS-052"
+      ],
+      "hills": []
+    },
+    {
+      "id": "refswc0",
+      "name": "",
+      "gpx": "refswc0.gpx",
+      "stats": {
+        "distanceKm": 18.18,
+        "ascentM": 934,
+        "descentM": 930,
+        "maxEleM": 924,
+        "start": {
+          "lat": 57.020001,
+          "lon": -4.436181
+        }
+      },
+      "parking": {
+        "label": "Start of GPX route",
+        "lat": 57.020001,
+        "lon": -4.436181
+      },
+      "summits": [
+        "GM/CS-059"
+      ],
+      "hills": [
+        624
+      ]
+    }
+  ],
+  "name": "Gairbeinn, Meall na h-aisre & Munro",
+  "tags": [],
+  "notes": "",
+  "links": [],
+  "photos": [],
+  "timetable": {
+    "start": "07:00",
+    "stages": [
+      {
+        "id": "utwn6z",
+        "type": "drive",
+        "label": "",
+        "minutes": 185,
+        "route": "rlk4qsz"
+      },
+      {
+        "id": "vuo279",
+        "type": "walk",
+        "label": "Walk in",
+        "minutes": 75,
+        "route": "rlk4qsz"
+      },
+      {
+        "id": "ao5luh",
+        "type": "activate",
+        "label": "",
+        "minutes": 40,
+        "summit": "GM/CS-052"
+      },
+      {
+        "id": "ku0jev",
+        "type": "walk",
+        "label": "Walk back",
+        "minutes": 55,
+        "route": "rlk4qsz"
+      },
+      {
+        "id": "x88zcu",
+        "type": "drive",
+        "label": "",
+        "minutes": 5,
+        "route": "refswc0"
+      },
+      {
+        "id": "9qz9bm",
+        "type": "walk",
+        "label": "Walk to Geal Charn",
+        "minutes": 115,
+        "route": "refswc0"
+      },
+      {
+        "id": "bi8v5b",
+        "type": "walk",
+        "label": "Walk to Meall na h-Aisre",
+        "minutes": 90,
+        "route": "refswc0"
+      },
+      {
+        "id": "hjy17o",
+        "type": "activate",
+        "label": "",
+        "minutes": 40,
+        "summit": "GM/CS-059"
+      },
+      {
+        "id": "284age",
+        "type": "walk",
+        "label": "Walk out",
+        "minutes": 90,
+        "route": "refswc0"
+      },
+      {
+        "id": "qmrrxn",
+        "type": "drive",
+        "label": "Drive home",
+        "minutes": 180
+      }
+    ]
+  },
+  "id": "gairbeinn-meall-na-h-aisre-munro",
+  "updated": "2026-12-27T22:20:37.353Z",
+  "created": "2026-12-27T22:20:37.353Z"
+}

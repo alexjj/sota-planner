@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" creator="www.plotaroute.com" version="1.1"  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+<metadata>
+<desc>Route created on plotaroute.com</desc>
+</metadata>
+<wpt lat="57.028742" lon="-4.525681">
+<time>2026-12-27T00:00:00Z</time>
+<name>Start on G</name>
+<cmt>Start on General Wade&#39;s Military Road</cmt>
+<desc>Start on General Wade&#39;s Military Road</desc>
+<sym>Flag, Blue</sym>
+<type>Waypoint</type>
+</wpt>
+<wpt lat="57.028838" lon="-4.526099">
+<time>2026-12-27T00:00:25Z</time>
+<name>Keep left</name>
+<cmt>Keep left</cmt>
+<desc>Keep left</desc>
+<sym>Straight</sym>
+<type>Waypoint</type>
+</wpt>
+<wpt lat="57.0516433" lon="-4.5397997">
+<time>2026-12-27T01:05:11Z</time>
+<name>FINISH</name>
+<cmt>FINISH</cmt>
+<desc>FINISH</desc>
+<sym>Flag, Blue</sym>
+<type>Waypoint</type>
+</wpt>
+<trk>
+<name>Gairbeinn</name>
+<trkseg>
+<trkpt lat="57.028742" lon="-4.525681">
+<ele>339</ele>
+<time>2026-12-27T00:00:00Z</time></trkpt>
+<trkpt lat="57.028742" lon="-4.525681">
+<ele>339</ele>
+<time>2026-12-27T00:00:00Z</time></trkpt>
+<trkpt lat="57.028838" lon="-4.526099">
+<ele>339</ele>
+<time>2026-12-27T00:00:25Z</time></trkpt>
+<trkpt lat="57.028988" lon="-4.526764">
+<ele>340</ele>
+<time>2026-12-27T00:01:06Z</time></trkpt>
+<trkpt lat="57.029117" lon="-4.527225">
+<ele>340</ele>
+<time>2026-12-27T00:01:36Z</time></trkpt>
+<trkpt lat="57.029161" lon="-4.527416">
+<ele>340</ele>
+<time>2026-12-27T00:01:48Z</time></trkpt>
+<trkpt lat="57.029161" lon="-4.527416">
+<ele>340</ele>
+<time>2026-12-27T00:01:48Z</time></trkpt>
+<trkpt lat="57.029368" lon="-4.528306">
+<ele>343</ele>
+<time>2026-12-27T00:02:44Z</time></trkpt>
+<trkpt lat="57.029469" lon="-4.529075">
+<ele>345</ele>
+<time>2026-12-27T00:03:31Z</time></trkpt>
+<trkpt lat="57.0296" lon="-4.529649">
+<ele>347</ele>
+<time>2026-12-27T00:04:07Z</time></trkpt>
+<trkpt lat="57.029624" lon="-4.530236">
+<ele>348</ele>
+<time>2026-12-27T00:04:42Z</time></trkpt>
+<trkpt lat="57.029718" lon="-4.530701">
+<ele>349</ele>
+<time>2026-12-27T00:05:11Z</time></trkpt>
+<trkpt lat="57.030058" lon="-4.531266">
+<ele>352</ele>
+<time>2026-12-27T00:06:00Z</time></trkpt>
+<trkpt lat="57.030206" lon="-4.532514">
+<ele>352</ele>
+<time>2026-12-27T00:07:13Z</time></trkpt>
+<trkpt lat="57.030244" lon="-4.532975">
+<ele>352</ele>
+<time>2026-12-27T00:07:40Z</time></trkpt>
+<trkpt lat="57.030369" lon="-4.533363">
+<ele>353</ele>
+<time>2026-12-27T00:08:06Z</time></trkpt>
+<trkpt lat="57.030385" lon="-4.53354">
+<ele>354</ele>
+<time>2026-12-27T00:08:16Z</time></trkpt>
+<trkpt lat="57.030343" lon="-4.533712">
+<ele>354</ele>
+<time>2026-12-27T00:08:27Z</time></trkpt>
+<trkpt lat="57.030361" lon="-4.533911">
+<ele>355</ele>
+<time>2026-12-27T00:08:39Z</time></trkpt>
+<trkpt lat="57.030537" lon="-4.535169">
+<ele>360</ele>
+<time>2026-12-27T00:09:57Z</time></trkpt>
+<trkpt lat="57.031463" lon="-4.542776">
+<ele>382</ele>
+<time>2026-12-27T00:17:39Z</time></trkpt>
+<trkpt lat="57.0339489" lon="-4.5432276">
+<ele>425</ele>
+<time>2026-12-27T00:22:45Z</time></trkpt>
+<trkpt lat="57.0343933" lon="-4.5435923">
+<ele>435</ele>
+<time>2026-12-27T00:23:45Z</time></trkpt>
+<trkpt lat="57.035593" lon="-4.5442414">
+<ele>460</ele>
+<time>2026-12-27T00:26:22Z</time></trkpt>
+<trkpt lat="57.0366554" lon="-4.5452714">
+<ele>489</ele>
+<time>2026-12-27T00:28:58Z</time></trkpt>
+<trkpt lat="57.0389203" lon="-4.5463872">
+<ele>516</ele>
+<time>2026-12-27T00:33:31Z</time></trkpt>
+<trkpt lat="57.0396442" lon="-4.5464945">
+<ele>528</ele>
+<time>2026-12-27T00:34:59Z</time></trkpt>
+<trkpt lat="57.0417455" lon="-4.5479107">
+<ele>563</ele>
+<time>2026-12-27T00:39:29Z</time></trkpt>
+<trkpt lat="57.0435431" lon="-4.5482326">
+<ele>604</ele>
+<time>2026-12-27T00:43:22Z</time></trkpt>
+<trkpt lat="57.0475818" lon="-4.5469666">
+<ele>767</ele>
+<time>2026-12-27T00:53:23Z</time></trkpt>
+<trkpt lat="57.0501611" lon="-4.5422459">
+<ele>867</ele>
+<time>2026-12-27T01:01:34Z</time></trkpt>
+<trkpt lat="57.0516433" lon="-4.5397997">
+<ele>884</ele>
+<time>2026-12-27T01:05:11Z</time></trkpt>
+</trkseg>
+</trk>
+</gpx>
