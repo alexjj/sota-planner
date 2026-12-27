@@ -1,0 +1,164 @@
+{
+  "routes": [
+    {
+      "id": "rhnwikl",
+      "name": "",
+      "gpx": "rhnwikl.gpx",
+      "stats": {
+        "distanceKm": 17.86,
+        "ascentM": 884,
+        "descentM": 886,
+        "maxEleM": 1059,
+        "start": {
+          "lat": 56.9033,
+          "lon": -3.40071
+        }
+      },
+      "parking": {
+        "label": "Start of GPX route",
+        "lat": 56.9033,
+        "lon": -3.40071
+      },
+      "summits": [],
+      "hills": [
+        463,
+        467,
+        479,
+        480
+      ],
+      "drawn": {
+        "points": [
+          {
+            "lat": 56.9033,
+            "lon": -3.400708
+          },
+          {
+            "lat": 56.908265,
+            "lon": -3.357125
+          },
+          {
+            "lat": 56.904624,
+            "lon": -3.339415
+          },
+          {
+            "lat": 56.901858,
+            "lon": -3.321648
+          },
+          {
+            "lat": 56.90078,
+            "lon": -3.312464
+          },
+          {
+            "lat": 56.904724,
+            "lon": -3.297946
+          },
+          {
+            "lat": 56.893624,
+            "lon": -3.292357
+          },
+          {
+            "lat": 56.89628,
+            "lon": -3.333492
+          },
+          {
+            "lat": 56.894179,
+            "lon": -3.338638
+          },
+          {
+            "lat": 56.884968,
+            "lon": -3.363533
+          },
+          {
+            "lat": 56.902843,
+            "lon": -3.399239
+          },
+          {
+            "lat": 56.903253,
+            "lon": -3.400548
+          }
+        ],
+        "modes": [
+          "path",
+          "path",
+          "line",
+          "line",
+          "path",
+          "path",
+          "path",
+          "line",
+          "path",
+          "path",
+          "path"
+        ]
+      }
+    }
+  ],
+  "name": "Glenshee munro tidy up",
+  "tags": [],
+  "notes": "",
+  "links": [],
+  "photos": [],
+  "timetable": {
+    "start": "07:00",
+    "stages": [
+      {
+        "id": "6j64zd",
+        "type": "drive",
+        "label": "",
+        "minutes": 95,
+        "route": "rhnwikl"
+      },
+      {
+        "id": "tspgua",
+        "type": "walk",
+        "label": "Walk to Carn an Tuirc",
+        "minutes": 70,
+        "route": "rhnwikl"
+      },
+      {
+        "id": "l40126",
+        "type": "walk",
+        "label": "Walk to Tolmount",
+        "minutes": 55,
+        "route": "rhnwikl"
+      },
+      {
+        "id": "mbyb05",
+        "type": "walk",
+        "label": "Walk to Tom Buidhe",
+        "minutes": 25,
+        "route": "rhnwikl"
+      },
+      {
+        "id": "ebs6nt",
+        "type": "walk",
+        "label": "Walk to Cairn of Claise",
+        "minutes": 45,
+        "route": "rhnwikl"
+      },
+      {
+        "id": "vvlocp",
+        "type": "activate",
+        "label": "GM/HES-008, GB-1893, GB-1894, GB-0835, GMFF-001, GB-0866,  ",
+        "minutes": 40,
+        "summit": null
+      },
+      {
+        "id": "29buid",
+        "type": "walk",
+        "label": "Walk out",
+        "minutes": 85,
+        "route": "rhnwikl"
+      },
+      {
+        "id": "f7flky",
+        "type": "drive",
+        "label": "Drive home",
+        "minutes": 95
+      }
+    ]
+  },
+  "id": "glenshee-munro-tidy-up",
+  "updated": "2026-12-27T18:51:20.221Z",
+  "created": "2026-12-27T18:51:20.221Z"
+}
