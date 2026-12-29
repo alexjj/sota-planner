@@ -5,13 +5,13 @@
       "name": "",
       "gpx": "rgx2fle.gpx",
       "stats": {
-        "distanceKm": 20.06,
-        "ascentM": 854,
-        "descentM": 857,
-        "maxEleM": 1146,
+        "distanceKm": 19.1,
+        "ascentM": 822,
+        "descentM": 820,
+        "maxEleM": 1139,
         "start": {
-          "lat": 56.952668,
-          "lon": -3.137938
+          "lat": 56.952328,
+          "lon": -3.136223
         }
       },
       "parking": {
@@ -23,52 +23,7 @@
         "GM/ES-008"
       ],
       "hills": [],
-      "company": "fraser",
-      "drawn": {
-        "points": [
-          {
-            "lat": 56.95267,
-            "lon": -3.137944
-          },
-          {
-            "lat": 56.958929,
-            "lon": -3.19478
-          },
-          {
-            "lat": 56.956214,
-            "lon": -3.221753
-          },
-          {
-            "lat": 56.960286,
-            "lon": -3.245548
-          },
-          {
-            "lat": 56.942826,
-            "lon": -3.218616
-          },
-          {
-            "lat": 56.929949,
-            "lon": -3.18636
-          },
-          {
-            "lat": 56.949193,
-            "lon": -3.158322
-          },
-          {
-            "lat": 56.952776,
-            "lon": -3.137936
-          }
-        ],
-        "modes": [
-          "path",
-          "path",
-          "path",
-          "path",
-          "path",
-          "path",
-          "path"
-        ]
-      }
+      "company": "fraser"
     }
   ],
   "name": "Lochnagar",
@@ -92,7 +47,7 @@
         "id": "ky4i9t",
         "type": "walk",
         "label": "Walk in",
-        "minutes": 150,
+        "minutes": 145,
         "route": "rgx2fle"
       },
       {
@@ -106,7 +61,7 @@
         "id": "fao6wx",
         "type": "walk",
         "label": "Walk out",
-        "minutes": 155,
+        "minutes": 145,
         "route": "rgx2fle"
       },
       {
@@ -118,6 +73,6 @@
     ]
   },
   "id": "lochnagar-with-tim",
-  "updated": "2026-12-08T21:36:50.721Z",
+  "updated": "2026-12-29T21:34:03.878Z",
   "created": "2026-12-02T14:59:13.143Z"
 }
