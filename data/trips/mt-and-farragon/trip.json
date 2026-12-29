@@ -1,0 +1,97 @@
+{
+  "routes": [
+    {
+      "id": "r9wevlj",
+      "name": "",
+      "gpx": "r9wevlj.gpx",
+      "stats": {
+        "distanceKm": 7.44,
+        "ascentM": 684,
+        "descentM": 298,
+        "maxEleM": 783,
+        "start": {
+          "lat": 56.666481,
+          "lon": -3.996218
+        }
+      },
+      "parking": {
+        "label": "Start of GPX route",
+        "lat": 56.666481,
+        "lon": -3.996218
+      },
+      "summits": [
+        "GM/CS-080",
+        "GM/CS-081"
+      ],
+      "hills": []
+    }
+  ],
+  "name": "MT and Farragon",
+  "tags": [
+    "Corbett"
+  ],
+  "notes": "",
+  "links": [],
+  "photos": [
+    {
+      "file": "my8zrpij-fupo-pasted.jpg",
+      "caption": "Parking"
+    }
+  ],
+  "timetable": {
+    "start": "07:00",
+    "stages": [
+      {
+        "id": "44unqo",
+        "type": "drive",
+        "label": "",
+        "minutes": 160,
+        "route": "r9wevlj"
+      },
+      {
+        "id": "7i0vq6",
+        "type": "walk",
+        "label": "Walk in",
+        "minutes": 65,
+        "route": "r9wevlj"
+      },
+      {
+        "id": "a6u6zp",
+        "type": "activate",
+        "label": "",
+        "minutes": 40,
+        "summit": "GM/CS-080"
+      },
+      {
+        "id": "xvwf2s",
+        "type": "walk",
+        "label": "Walk to Farragon Hill",
+        "minutes": 75,
+        "route": "r9wevlj"
+      },
+      {
+        "id": "s1ojqq",
+        "type": "activate",
+        "label": "",
+        "minutes": 40,
+        "summit": "GM/CS-081"
+      },
+      {
+        "id": "edhy70",
+        "type": "walk",
+        "label": "Walk back",
+        "minutes": 125,
+        "route": "r9wevlj"
+      },
+      {
+        "id": "2sy206",
+        "type": "drive",
+        "label": "Drive home",
+        "minutes": 160
+      }
+    ]
+  },
+  "id": "mt-and-farragon",
+  "updated": "2026-12-29T17:43:44.190Z",
+  "created": "2026-12-29T17:43:44.190Z"
+}
