@@ -1,0 +1,90 @@
+{
+  "routes": [
+    {
+      "id": "rw22gud",
+      "name": "",
+      "gpx": "rw22gud.gpx",
+      "stats": {
+        "distanceKm": 2.43,
+        "ascentM": 301,
+        "descentM": 6,
+        "maxEleM": 324,
+        "start": {
+          "lat": 56.085657,
+          "lon": -4.539122
+        }
+      },
+      "parking": {
+        "label": "Start of GPX route",
+        "lat": 56.085657,
+        "lon": -4.539122
+      },
+      "summits": [
+        "GM/SS-239"
+      ],
+      "hills": [],
+      "drawn": {
+        "points": [
+          {
+            "lat": 56.085658,
+            "lon": -4.539121
+          },
+          {
+            "lat": 56.098597,
+            "lon": -4.521142
+          }
+        ],
+        "modes": [
+          "path"
+        ]
+      }
+    }
+  ],
+  "name": "Conic from Drymen",
+  "tags": [],
+  "notes": "",
+  "links": [],
+  "photos": [],
+  "timetable": {
+    "start": "09:00",
+    "stages": [
+      {
+        "id": "ktt0md",
+        "type": "drive",
+        "label": "",
+        "minutes": 10,
+        "route": "rw22gud"
+      },
+      {
+        "id": "yqt4i5",
+        "type": "walk",
+        "label": "Walk in",
+        "minutes": 50,
+        "route": "rw22gud"
+      },
+      {
+        "id": "zflwzw",
+        "type": "activate",
+        "label": "",
+        "minutes": 40,
+        "summit": "GM/SS-239"
+      },
+      {
+        "id": "2eer3k",
+        "type": "walk",
+        "label": "Walk back",
+        "minutes": 35,
+        "route": "rw22gud"
+      },
+      {
+        "id": "apehcm",
+        "type": "drive",
+        "label": "Drive home",
+        "minutes": 10
+      }
+    ]
+  },
+  "id": "conic-from-drymen",
+  "updated": "2026-12-29T20:44:14.835Z",
+  "created": "2026-12-29T20:44:14.835Z"
+}
