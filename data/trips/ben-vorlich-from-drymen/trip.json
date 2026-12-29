@@ -1,0 +1,95 @@
+{
+  "routes": [
+    {
+      "id": "rj5y600",
+      "name": "",
+      "gpx": "rj5y600.gpx",
+      "stats": {
+        "distanceKm": 6.82,
+        "ascentM": 924,
+        "descentM": 0,
+        "maxEleM": 938,
+        "start": {
+          "lat": 56.252013,
+          "lon": -4.70866
+        }
+      },
+      "parking": {
+        "label": "Start of GPX route",
+        "lat": 56.252014,
+        "lon": -4.708655
+      },
+      "summits": [
+        "GM/SS-013"
+      ],
+      "hills": [],
+      "drawn": {
+        "points": [
+          {
+            "lat": 56.252018,
+            "lon": -4.708669
+          },
+          {
+            "lat": 56.245216,
+            "lon": -4.731953
+          },
+          {
+            "lat": 56.273873,
+            "lon": -4.754891
+          }
+        ],
+        "modes": [
+          "path",
+          "path"
+        ]
+      }
+    }
+  ],
+  "name": "Ben Vorlich from Drymen",
+  "tags": [],
+  "notes": "",
+  "links": [],
+  "photos": [],
+  "timetable": {
+    "start": "08:00",
+    "stages": [
+      {
+        "id": "7bqcbb",
+        "type": "drive",
+        "label": "From Drymen",
+        "minutes": 45,
+        "route": "rj5y600"
+      },
+      {
+        "id": "y8bs0p",
+        "type": "walk",
+        "label": "Walk in",
+        "minutes": 140,
+        "route": "rj5y600"
+      },
+      {
+        "id": "g9qz3i",
+        "type": "activate",
+        "label": "",
+        "minutes": 40,
+        "summit": "GM/SS-013"
+      },
+      {
+        "id": "wlgrg3",
+        "type": "walk",
+        "label": "Walk back",
+        "minutes": 105,
+        "route": "rj5y600"
+      },
+      {
+        "id": "ltklu4",
+        "type": "drive",
+        "label": "Drymen",
+        "minutes": 45
+      }
+    ]
+  },
+  "id": "ben-vorlich-from-drymen",
+  "updated": "2026-12-29T20:30:12.210Z",
+  "created": "2026-12-29T20:30:12.210Z"
+}
