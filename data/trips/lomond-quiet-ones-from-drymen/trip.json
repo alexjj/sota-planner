@@ -1,0 +1,95 @@
+{
+  "routes": [
+    {
+      "id": "rn5ds62",
+      "name": "",
+      "gpx": "rn5ds62.gpx",
+      "stats": {
+        "distanceKm": 14.57,
+        "ascentM": 763,
+        "descentM": 763,
+        "maxEleM": 595,
+        "start": {
+          "lat": 56.112078,
+          "lon": -4.576006
+        }
+      },
+      "parking": {
+        "label": "Start of GPX route",
+        "lat": 56.112078,
+        "lon": -4.576006
+      },
+      "summits": [
+        "GM/SS-124",
+        "GM/SS-117"
+      ],
+      "hills": []
+    }
+  ],
+  "name": "Lomond Quiet ones from Drymen",
+  "tags": [],
+  "notes": "",
+  "links": [
+    {
+      "label": "alt. ending route",
+      "url": "https://www.plotaroute.com/route/3513509"
+    }
+  ],
+  "photos": [],
+  "timetable": {
+    "start": "08:00",
+    "stages": [
+      {
+        "id": "y3ij6o",
+        "type": "drive",
+        "label": "",
+        "minutes": 15,
+        "route": "rn5ds62"
+      },
+      {
+        "id": "tnj05f",
+        "type": "walk",
+        "label": "Walk in",
+        "minutes": 95,
+        "route": "rn5ds62"
+      },
+      {
+        "id": "9yefnx",
+        "type": "activate",
+        "label": "",
+        "minutes": 40,
+        "summit": "GM/SS-124"
+      },
+      {
+        "id": "t3ak48",
+        "type": "walk",
+        "label": "Walk to Beinn Uird",
+        "minutes": 50,
+        "route": "rn5ds62"
+      },
+      {
+        "id": "itjc21",
+        "type": "activate",
+        "label": "",
+        "minutes": 40,
+        "summit": "GM/SS-117"
+      },
+      {
+        "id": "drsxuz",
+        "type": "walk",
+        "label": "Walk out",
+        "minutes": 95,
+        "route": "rn5ds62"
+      },
+      {
+        "id": "zf9kfw",
+        "type": "drive",
+        "label": "Drive home",
+        "minutes": 15
+      }
+    ]
+  },
+  "id": "lomond-quiet-ones-from-drymen",
+  "updated": "2026-12-29T21:13:05.550Z",
+  "created": "2026-12-29T21:13:05.550Z"
+}
