@@ -1,0 +1,95 @@
+{
+  "routes": [
+    {
+      "id": "rtsnjfi",
+      "name": "",
+      "gpx": "rtsnjfi.gpx",
+      "stats": {
+        "distanceKm": 5.1,
+        "ascentM": 536,
+        "descentM": 0,
+        "maxEleM": 566,
+        "start": {
+          "lat": 56.112033,
+          "lon": -4.576114
+        }
+      },
+      "parking": {
+        "label": "Start of GPX route",
+        "lat": 56.112033,
+        "lon": -4.576114
+      },
+      "summits": [
+        "GM/SS-124"
+      ],
+      "hills": [],
+      "drawn": {
+        "points": [
+          {
+            "lat": 56.112078,
+            "lon": -4.576184
+          },
+          {
+            "lat": 56.13563,
+            "lon": -4.549413
+          },
+          {
+            "lat": 56.137319,
+            "lon": -4.545904
+          }
+        ],
+        "modes": [
+          "path",
+          "line"
+        ]
+      }
+    }
+  ],
+  "name": "Binnean nan Gobhar from Drymen",
+  "tags": [],
+  "notes": "",
+  "links": [],
+  "photos": [],
+  "timetable": {
+    "start": "08:30",
+    "stages": [
+      {
+        "id": "t684xv",
+        "type": "drive",
+        "label": "",
+        "minutes": 15,
+        "route": "rtsnjfi"
+      },
+      {
+        "id": "vdcdu3",
+        "type": "walk",
+        "label": "Walk in",
+        "minutes": 95,
+        "route": "rtsnjfi"
+      },
+      {
+        "id": "omuaxl",
+        "type": "activate",
+        "label": "",
+        "minutes": 40,
+        "summit": "GM/SS-124"
+      },
+      {
+        "id": "832099",
+        "type": "walk",
+        "label": "Walk back",
+        "minutes": 75,
+        "route": "rtsnjfi"
+      },
+      {
+        "id": "ojomcy",
+        "type": "drive",
+        "label": "Drive home",
+        "minutes": 15
+      }
+    ]
+  },
+  "id": "binnean-nan-gobhar-from-drymen",
+  "updated": "2026-12-29T21:18:52.353Z",
+  "created": "2026-12-29T21:18:52.353Z"
+}
