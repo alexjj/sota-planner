@@ -1,0 +1,80 @@
+{
+  "routes": [
+    {
+      "id": "r7298hb",
+      "name": "",
+      "gpx": "r7298hb.gpx",
+      "stats": {
+        "distanceKm": 7.42,
+        "ascentM": 532,
+        "descentM": 51,
+        "maxEleM": 574,
+        "start": {
+          "lat": 56.035831,
+          "lon": -4.366055
+        }
+      },
+      "parking": {
+        "label": "Start of GPX route",
+        "lat": 56.035831,
+        "lon": -4.366055
+      },
+      "summits": [
+        "GM/SS-126"
+      ],
+      "hills": []
+    }
+  ],
+  "name": "Earl's Seat From Drymen",
+  "tags": [],
+  "notes": "",
+  "links": [],
+  "photos": [
+    {
+      "file": "my96ory8-2vu9-pasted.jpg",
+      "caption": "Park up this road somewhere"
+    }
+  ],
+  "timetable": {
+    "start": "09:00",
+    "stages": [
+      {
+        "id": "4myejb",
+        "type": "drive",
+        "label": "",
+        "minutes": 15,
+        "route": "r7298hb"
+      },
+      {
+        "id": "mgez5a",
+        "type": "walk",
+        "label": "Walk in",
+        "minutes": 120,
+        "route": "r7298hb"
+      },
+      {
+        "id": "7d6ouu",
+        "type": "activate",
+        "label": "",
+        "minutes": 40,
+        "summit": "GM/SS-126"
+      },
+      {
+        "id": "rqfs7d",
+        "type": "walk",
+        "label": "Walk back",
+        "minutes": 100,
+        "route": "r7298hb"
+      },
+      {
+        "id": "raxof8",
+        "type": "drive",
+        "label": "Drive home",
+        "minutes": 15
+      }
+    ]
+  },
+  "id": "earl-s-seat-from-drymen",
+  "updated": "2026-12-29T20:54:25.669Z",
+  "created": "2026-12-29T20:54:25.669Z"
+}
