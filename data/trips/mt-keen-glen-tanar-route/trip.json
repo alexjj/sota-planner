@@ -1,0 +1,97 @@
+{
+  "routes": [
+    {
+      "id": "rdfqshh",
+      "name": "",
+      "gpx": "rdfqshh.gpx",
+      "stats": {
+        "distanceKm": 14.64,
+        "ascentM": 782,
+        "descentM": 19,
+        "maxEleM": 934,
+        "start": {
+          "lat": 57.057162,
+          "lon": -2.859956
+        }
+      },
+      "parking": {
+        "label": "Start of GPX route",
+        "lat": 57.057162,
+        "lon": -2.859956
+      },
+      "summits": [
+        "GM/ES-014"
+      ],
+      "hills": [],
+      "bikeDrops": [
+        {
+          "lat": 56.994651,
+          "lon": -2.978722
+        }
+      ]
+    }
+  ],
+  "name": "Mt. Keen Glen Tanar route",
+  "tags": [
+    "Bike"
+  ],
+  "notes": "",
+  "links": [],
+  "photos": [],
+  "timetable": {
+    "start": "07:00",
+    "stages": [
+      {
+        "id": "spiyk2",
+        "type": "drive",
+        "label": "",
+        "minutes": 60,
+        "route": "rdfqshh"
+      },
+      {
+        "id": "vfewct",
+        "type": "cycle",
+        "label": "Cycle in",
+        "minutes": 60,
+        "route": "rdfqshh"
+      },
+      {
+        "id": "9q4sqh",
+        "type": "walk",
+        "label": "Walk in",
+        "minutes": 75,
+        "route": "rdfqshh"
+      },
+      {
+        "id": "x3234b",
+        "type": "activate",
+        "label": "",
+        "minutes": 40,
+        "summit": "GM/ES-014"
+      },
+      {
+        "id": "vl0j3f",
+        "type": "walk",
+        "label": "Walk back to the bike",
+        "minutes": 55,
+        "route": "rdfqshh"
+      },
+      {
+        "id": "c8l59f",
+        "type": "cycle",
+        "label": "Cycle out",
+        "minutes": 35,
+        "route": "rdfqshh"
+      },
+      {
+        "id": "nganea",
+        "type": "drive",
+        "label": "Drive home",
+        "minutes": 60
+      }
+    ]
+  },
+  "id": "mt-keen-glen-tanar-route",
+  "updated": "2026-12-29T21:37:36.416Z",
+  "created": "2026-12-29T21:37:36.416Z"
+}
