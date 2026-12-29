@@ -39,7 +39,7 @@
   "links": [],
   "photos": [],
   "timetable": {
-    "start": "07:00",
+    "start": "09:00",
     "stages": [
       {
         "id": "spiyk2",
@@ -92,6 +92,6 @@
     ]
   },
   "id": "mt-keen-glen-tanar-route",
-  "updated": "2026-12-29T21:37:36.416Z",
+  "updated": "2026-12-29T21:46:47.880Z",
   "created": "2026-12-29T21:37:36.416Z"
 }
