@@ -131,7 +131,7 @@ Until you save your own, you get starting goals: all of GM, every Munro and each
 
 ## Timetables
 
-**Timetables** in the header puts every trip not marked done side by side, Gantt-style. Each row is
+**Timetables** in the header puts every trip not hidden side by side, Gantt-style. Each row is
 one trip's timetable as coloured bars for its drives, walks, cycling, activations, breaks and camps,
 against the hours of the day along the top. All the trips leave home at the same time, set with
 **Leave home at**, and the rows go from the shortest day to the longest. Each row shows the total

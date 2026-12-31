@@ -1,5 +1,5 @@
 <script>
-  // Every planned trip (not marked done) as a row of timetable bars, all leaving
+  // Every planned trip (not hidden) as a row of timetable bars, all leaving
   // home at the same time, shortest day first, so you can see at a glance what
   // fits in the time you have. The start and "back by" times are remembered in
   // this browser only.
@@ -93,7 +93,7 @@
     {#if backBy}<button class="small" onclick={() => (backBy = '')}>Clear</button>{/if}
   </div>
   <p class="muted small intro">
-    Every trip not marked done, leaving home at the same time, shortest day first. Bars are the stages from each
+    Every trip not hidden, leaving home at the same time, shortest day first. Bars are the stages from each
     trip's timetable; hover over one for its times. Overnight camps that run "until" a time still end then.
   </p>
 

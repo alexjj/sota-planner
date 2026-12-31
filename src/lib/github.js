@@ -205,7 +205,7 @@ export function saveTrip(s, id, body) {
     const writes = plan.writes.map((w) => ({ ...w, path: dir + w.path }));
     writes.push({ path: INDEX, text: indexText(upsertIndex(index, plan.trip, plan.tracks)) });
     const verb = isNew ? 'Add trip'
-      : !!plan.trip.done !== !!prev?.done ? (plan.trip.done ? 'Mark trip done' : 'Mark trip not done')
+      : !!plan.trip.done !== !!prev?.done ? (plan.trip.done ? 'Hide trip' : 'Unhide trip')
       : 'Update trip';
     await commit(s, snap, writes, plan.deletes.map((f) => dir + f), `${verb}: ${plan.trip.name}`);
     return { id: tripId, trip: plan.trip };

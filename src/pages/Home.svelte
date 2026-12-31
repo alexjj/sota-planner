@@ -31,7 +31,7 @@
   let error = $state('');
   let highlighted = $state(null);
   let archiveOpen = $state(false);
-  let saving = $state(new Set()); // trip ids being marked done / not done
+  let saving = $state(new Set()); // trip ids being hidden / unhidden
   let routeGroup = $state.raw(null);
   const trackLayers = new Map();
   const tripGroups = new Map(); // trip id -> its lines and parking on the map
@@ -51,7 +51,7 @@
   const archived = $derived(filtered.filter((t) => t.done));
   const activeTotal = $derived(trips.filter((t) => !t.done).length);
 
-  // Done trips stay off the map unless the Done list is open.
+  // Hidden trips (`done` in the data) stay off the map unless the Hidden list is open.
   $effect(() => {
     if (!routeGroup) return;
     for (const t of trips) {
@@ -77,7 +77,7 @@
     }
   }
 
-  const tripLink = (t) => `<li><a href="#/trip/${encodeURIComponent(t.id)}">${esc(t.name)}</a>${t.done ? ' <span class="muted">(done)</span>' : ''}</li>`;
+  const tripLink = (t) => `<li><a href="#/trip/${encodeURIComponent(t.id)}">${esc(t.name)}</a>${t.done ? ' <span class="muted">(hidden)</span>' : ''}</li>`;
 
   function summitPopup(s) {
     const links = summitLinks(s.ref, s.name);
@@ -251,10 +251,10 @@
     <div class="title">
       <a class="name" href="#/trip/{encodeURIComponent(r.id)}">{r.name}</a>
       {#if edit}
-        <label class="done-box small muted" title={r.done ? 'Move back to the trip list' : 'Mark as done and move to the Done list'}>
+        <label class="done-box small muted" title={r.done ? 'Move back to the trip list' : 'Hide this trip: move it to the Hidden list'}>
           <input type="checkbox" checked={!!r.done} disabled={saving.has(r.id)}
                  onchange={(e) => setDone(r, e.currentTarget.checked)} />
-          {saving.has(r.id) ? 'Saving…' : 'Done'}
+          {saving.has(r.id) ? 'Saving…' : 'Hide'}
         </label>
       {/if}
     </div>
@@ -308,11 +308,11 @@
       </ul>
       {#if trips.some((t) => t.done)}
         <details class="archive" bind:open={archiveOpen}>
-          <summary>Done <span class="muted">({archived.length})</span></summary>
+          <summary>Hidden <span class="muted">({archived.length})</span></summary>
           <ul class="routes">
             {#each archived as r (r.id)}{@render card(r)}{/each}
           </ul>
-          {#if !archived.length}<p class="muted small">No done trips match.</p>{/if}
+          {#if !archived.length}<p class="muted small">No hidden trips match.</p>{/if}
         </details>
       {/if}
     {/if}
